@@ -1,0 +1,88 @@
+"""Build the artlab-fonts tree: one folder per family with its original files, licence and credits, and the
+catalogue entries Artlab ships. Sources are pinned; every file's SHA-256 is recorded."""
+import hashlib, json, shutil, sys, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+GOOGLE = "1179807583d55291a13604e30b6affd988d08bb4"     # google/fonts main, 9 Dec 2026
+# usage: build.py ARTLAB_ASSETS_FONTS DEPARTURE_MONO_ZIP (Artlab's assets/fonts, Departure Mono's v1.500 release zip)
+ASSETS, DEPARTURE_ZIP = map(Path, sys.argv[1:3])
+
+FAMILIES = [
+    # id, name, kinds, (google dir, files) or a local source
+    ("jacquard-12", "Jacquard 12", ["display", "pixel"], ("jacquard12", ["Jacquard12-Regular.ttf"])),
+    ("bungee-shade", "Bungee Shade", ["display"], ("bungeeshade", ["BungeeShade-Regular.ttf"])),
+    ("syne", "Syne", ["display"], ("syne", ["Syne[wght].ttf"])),
+    ("fraunces", "Fraunces", ["serif"], ("fraunces", ["Fraunces[SOFT,WONK,opsz,wght].ttf",
+                                                       "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf"])),
+    ("unbounded", "Unbounded", ["display"], ("unbounded", ["Unbounded[wght].ttf"])),
+    ("doto", "Doto", ["pixel"], ("doto", ["Doto[ROND,wght].ttf"])),
+    ("climate-crisis", "Climate Crisis", ["display"], ("climatecrisis", ["ClimateCrisis[YEAR].ttf"])),
+    ("bricolage-grotesque", "Bricolage Grotesque", ["display"], ("bricolagegrotesque",
+                                                                 ["BricolageGrotesque[opsz,wdth,wght].ttf"])),
+]
+
+def get(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "artlab-fonts-build"})
+    return urllib.request.urlopen(request, timeout=60).read()
+
+def designer(metadata):
+    for line in metadata.splitlines():
+        if line.startswith("designer:"):
+            return line.split(":", 1)[1].strip().strip('"')
+    raise ValueError("no designer")
+
+def style(file):
+    return "Italic" if "Italic" in file else "Regular"
+
+def pinned(path):
+    data = path.read_bytes()
+    return {"name": path.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+
+entries = []
+for family_id, name, kinds, (folder, files) in FAMILIES:
+    out = ROOT / family_id
+    out.mkdir(exist_ok=True)
+    base = f"https://raw.githubusercontent.com/google/fonts/{GOOGLE}/ofl/{folder}"
+    for file in files:
+        (out / file).write_bytes(get(f"{base}/{file.replace('[', '%5B').replace(']', '%5D')}"))
+    (out / "OFL.txt").write_bytes(get(f"{base}/OFL.txt"))
+    author = designer(get(f"{base}/METADATA.pb").decode())
+    source = f"https://github.com/google/fonts/tree/{GOOGLE}/ofl/{folder}"
+    (out / "CREDITS.md").write_text(f"# {name}\n\nBy {author}. SIL Open Font License 1.1 (OFL.txt).\n\n"
+                                    f"Source: {source}\n")
+    entries.append({"id": family_id, "name": name, "author": author, "source": source, "kinds": kinds,
+                    "faces": [{"style": style(file), "file": pinned(out / file)} for file in files],
+                    "licence": pinned(out / "OFL.txt")})
+
+# Departure Mono: its own release zip, whose LICENSE is the OFL (the repository's MIT covers the website)
+import zipfile
+out = ROOT / "departure-mono"; out.mkdir(exist_ok=True)
+with zipfile.ZipFile(DEPARTURE_ZIP) as zipped:
+    (out / "DepartureMono-Regular.otf").write_bytes(zipped.read("DepartureMono-1.500/DepartureMono-Regular.otf"))
+    (out / "OFL.txt").write_bytes(zipped.read("DepartureMono-1.500/LICENSE"))
+source = "https://github.com/rektdeckard/departure-mono/releases/tag/v1.500"
+(out / "CREDITS.md").write_text("# Departure Mono\n\nBy Helena Zhang. SIL Open Font License 1.1 (OFL.txt, from the "
+                                f"font's own release; the repository's MIT licence covers its website).\n\nSource: {source}\n")
+entries.append({"id": "departure-mono", "name": "Departure Mono", "author": "Helena Zhang", "source": source,
+                "kinds": ["mono", "pixel"], "faces": [{"style": "Regular", "file": pinned(out / "DepartureMono-Regular.otf")}],
+                "licence": pinned(out / "OFL.txt")})
+
+# Jester: moved out of the app into this catalogue; the files and licence as Artlab shipped them
+out = ROOT / "jester"; out.mkdir(exist_ok=True)
+faces = []
+for path in sorted(ASSETS.glob("Jester-*.ttf")):
+    shutil.copyfile(path, out / path.name)
+    number, card = path.stem.split("-")[1:3]
+    faces.append({"style": f"{number} {card.title()}", "file": pinned(out / path.name)})
+shutil.copyfile(ASSETS / "OFL-Jester.txt", out / "OFL.txt")
+source = "https://jester.grifi.fr"
+(out / "CREDITS.md").write_text("# Jester\n\nBy Benjamin Dumond, a fork of Velvetyne's Trickster. SIL Open Font "
+                                "License 1.1 (OFL.txt): Trickster's licence carries to its derivatives.\n\n"
+                                f"Source: {source}\n")
+entries.append({"id": "jester", "name": "Jester", "author": "Benjamin Dumond (after Velvetyne's Trickster)",
+                "source": source, "kinds": ["display"], "faces": faces, "licence": pinned(out / "OFL.txt")})
+
+(ROOT / "catalogue-entries.json").write_text(json.dumps({"families": entries}, indent=2, ensure_ascii=False) + "\n")
+print(len(entries), "families,", sum(len(e["faces"]) for e in entries), "faces,",
+      round(sum(f["file"]["size"] for e in entries for f in e["faces"]) / 1e6, 2), "MB")

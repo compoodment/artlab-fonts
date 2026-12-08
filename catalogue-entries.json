@@ -1,0 +1,422 @@
+{
+  "families": [
+    {
+      "id": "jacquard-12",
+      "name": "Jacquard 12",
+      "author": "Sarah Cadigan-Fried",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/jacquard12",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Jacquard12-Regular.ttf",
+            "size": 118448,
+            "sha256": "b1560583565a37f3d3a25cf2572df3efd2d773ecdcbb459dcd7ea0398cb840d1"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "dea0ea45c7835a51c20d24b9ef2ac03f5beec858995f5eda085540f1f7c713b7"
+      }
+    },
+    {
+      "id": "bungee-shade",
+      "name": "Bungee Shade",
+      "author": "David Jonathan Ross",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/bungeeshade",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BungeeShade-Regular.ttf",
+            "size": 304936,
+            "sha256": "665c626082682b462f4e696308eafa7071c114da8f8ff3fb73a289c7ff7df482"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4473,
+        "sha256": "d5787a50dde5be6c6daecab9ed459939b1bc37cff0d0e00257eaf1ec2cf4c16c"
+      }
+    },
+    {
+      "id": "syne",
+      "name": "Syne",
+      "author": "Bonjour Monde, Lucas Descroix, George Triantafyllakos",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/syne",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Syne[wght].ttf",
+            "size": 146980,
+            "sha256": "ce5ac77142a65cab2248a1a2ebb740b1d4d9c20b52488877d3ff664d1356104a"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4402,
+        "sha256": "cc43cdce6f91c57989af8459341c276655e34224e954fa69c2ad700831a742d8"
+      }
+    },
+    {
+      "id": "fraunces",
+      "name": "Fraunces",
+      "author": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/fraunces",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+            "size": 360440,
+            "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+          }
+        },
+        {
+          "style": "Italic",
+          "file": {
+            "name": "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+            "size": 414904,
+            "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4391,
+        "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+      }
+    },
+    {
+      "id": "unbounded",
+      "name": "Unbounded",
+      "author": "NaN",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/unbounded",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Unbounded[wght].ttf",
+            "size": 778272,
+            "sha256": "323b511be380c8d474ef030686b71aedde501f8d9cd46da558b7c40454372c3f"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4392,
+        "sha256": "31e5d4e83955e7103c34570dd49b0570ef490800bd65b42923c0dd02445263b3"
+      }
+    },
+    {
+      "id": "doto",
+      "name": "Doto",
+      "author": "Óliver Lalan",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/doto",
+      "kinds": [
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Doto[ROND,wght].ttf",
+            "size": 456924,
+            "sha256": "6f4fe7d37853b91df3698daa84cde2dbe1c9695d88c986e6510134910337d426"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4382,
+        "sha256": "26a7b58bdba6cda8a78ca6e8b3791d8013b8abc6d5e6519f84193893aee02020"
+      }
+    },
+    {
+      "id": "climate-crisis",
+      "name": "Climate Crisis",
+      "author": "Daniel Coull, Eino Korkala",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/climatecrisis",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "ClimateCrisis[YEAR].ttf",
+            "size": 3601356,
+            "sha256": "4b25279f80e420f9f09dbba13eb14d0beabfa013d17f74bad19cc9fdf4d55523"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "ff2b5b1644c4fcdf1d5bea41205b694e0d865f3170301e4143a8b6f43ac72ebe"
+      }
+    },
+    {
+      "id": "bricolage-grotesque",
+      "name": "Bricolage Grotesque",
+      "author": "Mathieu Triay",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/bricolagegrotesque",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BricolageGrotesque[opsz,wdth,wght].ttf",
+            "size": 408496,
+            "sha256": "413e7357809ddd12fd80a96a8a396de0e401638d4acd3cb3e37532f0472ac682"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4403,
+        "sha256": "4b5a7d8f37f5602621c8a8d7358a6a2e71317e6c231c661e15aef0275d3e07ba"
+      }
+    },
+    {
+      "id": "departure-mono",
+      "name": "Departure Mono",
+      "author": "Helena Zhang",
+      "source": "https://github.com/rektdeckard/departure-mono/releases/tag/v1.500",
+      "kinds": [
+        "mono",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "DepartureMono-Regular.otf",
+            "size": 84480,
+            "sha256": "4d53f663155cf8bf7ffc8e688776e719625f7bbb80a8d90073438b249261a2e0"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4357,
+        "sha256": "b65e42750f3cb65437a97f4dfd781c58f199259949db2341012be60e32500e83"
+      }
+    },
+    {
+      "id": "jester",
+      "name": "Jester",
+      "author": "Benjamin Dumond (after Velvetyne's Trickster)",
+      "source": "https://jester.grifi.fr",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "00 Fool",
+          "file": {
+            "name": "Jester-00-FOOL.ttf",
+            "size": 90556,
+            "sha256": "d08eed5c008490b0b9000397d179e06c2d25637572b6a5ae270511f3be7bca3e"
+          }
+        },
+        {
+          "style": "01 Magician",
+          "file": {
+            "name": "Jester-01-MAGICIAN.ttf",
+            "size": 161540,
+            "sha256": "91405a1e21d034df604deba72701e61f2abcb9fd60e04d9a7c8001664a0b75a1"
+          }
+        },
+        {
+          "style": "02 Priestess",
+          "file": {
+            "name": "Jester-02-PRIESTESS.ttf",
+            "size": 196320,
+            "sha256": "f57c34505cc533c13f54a26742ad3615c6069deccc20282fc39700d49b34fff7"
+          }
+        },
+        {
+          "style": "03 Empress",
+          "file": {
+            "name": "Jester-03-EMPRESS.ttf",
+            "size": 153368,
+            "sha256": "4b7a7541d3d6db25c6b6d09a36ef70b0bd54aa48c0bb0bc11dca897e6089f361"
+          }
+        },
+        {
+          "style": "04 Emperor",
+          "file": {
+            "name": "Jester-04-EMPEROR.ttf",
+            "size": 268940,
+            "sha256": "c755b57af13582eb6d3274894967037e5e9a651ed3679cc5e49975182d7664dc"
+          }
+        },
+        {
+          "style": "05 Hierophant",
+          "file": {
+            "name": "Jester-05-HIEROPHANT.ttf",
+            "size": 496680,
+            "sha256": "b127f3e26df0d068e8d3b4eb2c0e4b0c493607e02a50e6f808880b86efaad132"
+          }
+        },
+        {
+          "style": "06 Lover",
+          "file": {
+            "name": "Jester-06-LOVER.ttf",
+            "size": 584108,
+            "sha256": "a16fe6380b8b7beb9721086a6ab3ced0acd0883526354da1703a15f846e5ce54"
+          }
+        },
+        {
+          "style": "07 Chariot",
+          "file": {
+            "name": "Jester-07-CHARIOT.ttf",
+            "size": 754240,
+            "sha256": "bf52c5165cb539dd2f0846074434e31644c4daf79e60dfe6d2bdada460fced44"
+          }
+        },
+        {
+          "style": "08 Strength",
+          "file": {
+            "name": "Jester-08-STRENGTH.ttf",
+            "size": 705112,
+            "sha256": "c4292ccdc7c926ed073d221846cdb667074be82e8cf34e1f1f139e6c4a5a1226"
+          }
+        },
+        {
+          "style": "09 Hermit",
+          "file": {
+            "name": "Jester-09-HERMIT.ttf",
+            "size": 1081388,
+            "sha256": "8315a8f6d222db1739e5b57c60bed7fb0de750040e668b7c12db8f617b494b81"
+          }
+        },
+        {
+          "style": "10 Fortune",
+          "file": {
+            "name": "Jester-10-FORTUNE.ttf",
+            "size": 604052,
+            "sha256": "c4277a53560165f4ec081956fe7be15418e1d6b727f78a4b7a9d1fbfca190aed"
+          }
+        },
+        {
+          "style": "11 Justice",
+          "file": {
+            "name": "Jester-11-JUSTICE.ttf",
+            "size": 639180,
+            "sha256": "473adb152ba95449a3fdac9ffa28b6f56634bfd40d64b8be98d4e9f6b5cc9eba"
+          }
+        },
+        {
+          "style": "12 Hangedman",
+          "file": {
+            "name": "Jester-12-HANGEDMAN.ttf",
+            "size": 847720,
+            "sha256": "78f981af957172016597b8ae299ae925a8e88043c50b6e08031b022c739148af"
+          }
+        },
+        {
+          "style": "13 Death",
+          "file": {
+            "name": "Jester-13-DEATH.ttf",
+            "size": 758308,
+            "sha256": "428e3b12226d355e484229207405db023b6cda8316f7c72e380902b76b001175"
+          }
+        },
+        {
+          "style": "14 Temperance",
+          "file": {
+            "name": "Jester-14-TEMPERANCE.ttf",
+            "size": 718300,
+            "sha256": "01e4fc3793478582263512d4d0dd3b1c072589ac35f0e35d25b24fac34ddb557"
+          }
+        },
+        {
+          "style": "15 Devil",
+          "file": {
+            "name": "Jester-15-DEVIL.ttf",
+            "size": 841012,
+            "sha256": "3d9c458cb114713a40bdb18e12a9ae84bdf909da07ba2f1df1fe0e0b2a49864b"
+          }
+        },
+        {
+          "style": "16 Tower",
+          "file": {
+            "name": "Jester-16-TOWER.ttf",
+            "size": 1284800,
+            "sha256": "6ecac8d504a58d697b707ef30bc87aa90af2a63d13b7d94824c263067251e7ed"
+          }
+        },
+        {
+          "style": "17 Star",
+          "file": {
+            "name": "Jester-17-STAR.ttf",
+            "size": 722092,
+            "sha256": "969197e2f7220b73d2fa5bd8ed3e02d8b89ab657281b465fa63462403bdb1a0d"
+          }
+        },
+        {
+          "style": "18 Moon",
+          "file": {
+            "name": "Jester-18-MOON.ttf",
+            "size": 1530940,
+            "sha256": "18b125979c25ed5f3e4fdb9374127fa8ba1ac3a7b0203226a11036ab8bb0f261"
+          }
+        },
+        {
+          "style": "19 Sun",
+          "file": {
+            "name": "Jester-19-SUN.ttf",
+            "size": 1241904,
+            "sha256": "c1bd94d6941f7436e40d2efa90dde91bee8c713e447c55322e1508f51d4b4568"
+          }
+        },
+        {
+          "style": "20 Judgment",
+          "file": {
+            "name": "Jester-20-JUDGMENT.ttf",
+            "size": 1018372,
+            "sha256": "9f5d86cc0b6a3f6d8a336f12af64d590cab0866a7c9a946b4fb74b960ac34b46"
+          }
+        },
+        {
+          "style": "21 World",
+          "file": {
+            "name": "Jester-21-WORLD.ttf",
+            "size": 1137444,
+            "sha256": "1fd917fd14a69d44756330f98db212008a0bddb43088d4bfa3dd93469af22e73"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 5490,
+        "sha256": "05463fe1f8824587c5a31d9825a6037c78beef14f7d634fbfcbd567380cdc919"
+      }
+    }
+  ]
+}
