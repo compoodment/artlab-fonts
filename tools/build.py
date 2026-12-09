@@ -1,6 +1,6 @@
 """Build the artlab-fonts tree: one folder per family with its original files, licence and credits, and the
 catalogue entries Artlab ships. Sources are pinned; every file's SHA-256 is recorded."""
-import hashlib, json, shutil, sys, urllib.request
+import hashlib, json, shutil, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,6 +23,9 @@ FAMILIES = [
     ("sixtyfour", "Sixtyfour", ["display", "pixel", "mono"], ("sixtyfour", ["Sixtyfour[BLED,SCAN].ttf"])),
     ("redacted-script", "Redacted Script", ["display", "script"], ("redactedscript", ["RedactedScript-Regular.ttf",
                                                                     "RedactedScript-Light.ttf", "RedactedScript-Bold.ttf"])),
+    ("kablammo", "Kablammo", ["display"], ("kablammo", ["Kablammo[MORF].ttf"])),
+    ("danfo", "Danfo", ["serif", "display"], ("danfo", ["Danfo[ELSH].ttf"])),
+    ("rubik-puddles", "Rubik Puddles", ["display"], ("rubikpuddles", ["RubikPuddles-Regular.ttf"])),
 ]
 
 def get(url):

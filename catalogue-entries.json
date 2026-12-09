@@ -269,6 +269,79 @@
       }
     },
     {
+      "id": "kablammo",
+      "name": "Kablammo",
+      "author": "Vectro Type Foundry, Travis Kochel, Lizy Gershenzon, Daria Cohen, Ethan Cohen",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/kablammo",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Kablammo[MORF].ttf",
+            "size": 2209224,
+            "sha256": "900c8c183efc8d913da30dceb9e4e9886888bbd48847455343f12ce85a334925"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "f993b906272c2c0f13f12bc8fef1367a39164853dc69fc808fd26ec343fe58e8"
+      }
+    },
+    {
+      "id": "danfo",
+      "name": "Danfo",
+      "author": "Afrotype, Seyi Olusanya, Eyiyemi Adegbite, David Udoh, Mirko Velimirović",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/danfo",
+      "kinds": [
+        "serif",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Danfo[ELSH].ttf",
+            "size": 147264,
+            "sha256": "7e88c371ac63b0e4d0140812e703a3e021d37147a0df4f167ac324255a39d42f"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4380,
+        "sha256": "68e4cf6cb0eabde76d1fb41588062b2ee3882cd5fd1c868bcc8773788d848050"
+      }
+    },
+    {
+      "id": "rubik-puddles",
+      "name": "Rubik Puddles",
+      "author": "NaN, Luke Prowse",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/rubikpuddles",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "RubikPuddles-Regular.ttf",
+            "size": 404956,
+            "sha256": "ac690b0790b890a24c54997cfc66bde14d4648cb1a914e9b8754e9023bb0d342"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4406,
+        "sha256": "f9e2d4498ea80d38bac7b8841d68af68c132fa67e1552e7c05717e6987de1d74"
+      }
+    },
+    {
       "id": "departure-mono",
       "name": "Departure Mono",
       "author": "Helena Zhang",
