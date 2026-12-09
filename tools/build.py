@@ -65,6 +65,11 @@ FAMILIES = [
     ("bungee-hairline", "Bungee Hairline", ["display"], ("bungeehairline", ["BungeeHairline-Regular.ttf"])),
     ("tiny-5", "Tiny5", ["display", "pixel"], ("tiny5", ["Tiny5[BLED,JITT,ROND,wdth,wght].ttf", "Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf"])),
     ("anybody", "Anybody", ["display"], ("anybody", ["Anybody[wdth,wght].ttf", "Anybody-Italic[wdth,wght].ttf"])),
+    ("sixtyfour-convergence", "Sixtyfour Convergence", ["display", "pixel", "mono"], ("sixtyfourconvergence", ["SixtyfourConvergence[BLED,SCAN,XELA,YELA].ttf"])),
+    ("foldit", "Foldit", ["display"], ("foldit", ["Foldit[wght].ttf"])),
+    ("nabla", "Nabla", ["display"], ("nabla", ["Nabla[EDPT,EHLT].ttf"])),
+    ("bungee-spice", "Bungee Spice", ["display"], ("bungeespice", ["BungeeSpice-Regular.ttf"])),
+    ("bungee-tint", "Bungee Tint", ["display"], ("bungeetint", ["BungeeTint-Regular.ttf"])),
 ]
 
 def get(url):
