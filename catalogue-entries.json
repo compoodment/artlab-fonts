@@ -202,6 +202,73 @@
       }
     },
     {
+      "id": "sixtyfour",
+      "name": "Sixtyfour",
+      "author": "Jens Kutílek",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/sixtyfour",
+      "kinds": [
+        "display",
+        "pixel",
+        "mono"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Sixtyfour[BLED,SCAN].ttf",
+            "size": 71536,
+            "sha256": "3d5a3bb3257a491124347bac83ca7f0c8c77a9961270f353b498f3153e751c68"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4401,
+        "sha256": "a5ef1337c7efa6a7dfb4f23ada5dc9319653b60acb34601ed734608608fee39d"
+      }
+    },
+    {
+      "id": "redacted-script",
+      "name": "Redacted Script",
+      "author": "Christian Naths",
+      "source": "https://github.com/google/fonts/tree/1179807583d55291a13604e30b6affd988d08bb4/ofl/redactedscript",
+      "kinds": [
+        "display",
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "RedactedScript-Regular.ttf",
+            "size": 86144,
+            "sha256": "1ebaab9642a2f43fa33f449760469903143fd1d08b2433eb6c15e28602d9360d"
+          }
+        },
+        {
+          "style": "Light",
+          "file": {
+            "name": "RedactedScript-Light.ttf",
+            "size": 83316,
+            "sha256": "5ff11d7b9510a90cbee1525564457b6991a65e0a413ecc4fdbdde697452fe665"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "RedactedScript-Bold.ttf",
+            "size": 85240,
+            "sha256": "48ad6a76be6f094893541898d1c9a04e3debe48645c314cf07add92c019e7983"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4491,
+        "sha256": "ed836da2ff14b9b2d04001057e03c0531afdd2626bf66a612b17124589f58efa"
+      }
+    },
+    {
       "id": "departure-mono",
       "name": "Departure Mono",
       "author": "Helena Zhang",

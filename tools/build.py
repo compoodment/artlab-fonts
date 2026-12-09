@@ -20,6 +20,9 @@ FAMILIES = [
     ("climate-crisis", "Climate Crisis", ["display"], ("climatecrisis", ["ClimateCrisis[YEAR].ttf"])),
     ("bricolage-grotesque", "Bricolage Grotesque", ["display"], ("bricolagegrotesque",
                                                                  ["BricolageGrotesque[opsz,wdth,wght].ttf"])),
+    ("sixtyfour", "Sixtyfour", ["display", "pixel", "mono"], ("sixtyfour", ["Sixtyfour[BLED,SCAN].ttf"])),
+    ("redacted-script", "Redacted Script", ["display", "script"], ("redactedscript", ["RedactedScript-Regular.ttf",
+                                                                    "RedactedScript-Light.ttf", "RedactedScript-Bold.ttf"])),
 ]
 
 def get(url):
@@ -33,7 +36,8 @@ def designer(metadata):
     raise ValueError("no designer")
 
 def style(file):
-    return "Italic" if "Italic" in file else "Regular"
+    face = file.split("[", 1)[0].removesuffix(".ttf").rsplit("-", 1)[-1]
+    return face if face in {"Italic", "Light", "Bold"} else "Regular"
 
 def pinned(path):
     data = path.read_bytes()
@@ -45,7 +49,7 @@ for family_id, name, kinds, (folder, files) in FAMILIES:
     out.mkdir(exist_ok=True)
     base = f"https://raw.githubusercontent.com/google/fonts/{GOOGLE}/ofl/{folder}"
     for file in files:
-        (out / file).write_bytes(get(f"{base}/{file.replace('[', '%5B').replace(']', '%5D')}"))
+        (out / file).write_bytes(get(f"{base}/{urllib.parse.quote(file)}"))
     (out / "OFL.txt").write_bytes(get(f"{base}/OFL.txt"))
     author = designer(get(f"{base}/METADATA.pb").decode())
     source = f"https://github.com/google/fonts/tree/{GOOGLE}/ofl/{folder}"
