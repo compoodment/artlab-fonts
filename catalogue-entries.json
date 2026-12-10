@@ -2989,6 +2989,120 @@
         "size": 4398,
         "sha256": "111fd2463b6d65d75431bcdee7b54e0a0b88d5d7deca2ca562ba54f45f9128ba"
       }
+    },
+    {
+      "id": "datatype",
+      "name": "Datatype",
+      "author": "Frank Tisellano",
+      "source": "https://github.com/franktisellano/datatype/tree/1a17d767ba7fecd54d47ec11b2f7ed644a31513d",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Datatype[wdth,wght].ttf",
+            "size": 4201224,
+            "sha256": "ecc12db4d3d268be54f3de142064784633bf489081e70d0f29dde948a0bfc791"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4498,
+        "sha256": "9781f8ab404a801e577d98f28720b67158a6eff24220e5de0cd79b89b64a6dcc"
+      }
+    },
+    {
+      "id": "sekil",
+      "name": "Şekil",
+      "author": "Serkan Kösemek",
+      "source": "https://github.com/serkankosemek-maker/sekil/tree/ad7eb9d1c1a87d27b9dca5420958b717395ccd8d",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Sekil[ELSH].ttf",
+            "size": 72496,
+            "sha256": "6d4a911f660e4fa2bf33556125338ca03b3f7b823e0d5c6cb31eae6a80d802bb"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4391,
+        "sha256": "97c052a32390d0647ec821862e8dbe13463d9ccf5effbfae80ef1f2c3ceee491"
+      }
+    },
+    {
+      "id": "kariye",
+      "name": "Kariye",
+      "author": "Serkan Kösemek",
+      "source": "https://github.com/serkankosemek-maker/kariye/tree/2095ea8dd7d9ef28426f6575144c96ac43e35158",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Kariye-Regular.ttf",
+            "size": 617920,
+            "sha256": "7fc72f614f9cb6e7b8ec861bf16744a56c26ce169da7dea50ba0720214ed3008"
+          }
+        },
+        {
+          "style": "Light",
+          "file": {
+            "name": "Kariye-Light.ttf",
+            "size": 398084,
+            "sha256": "bc9fbaaf12c590f8898f0d544b6ad14b389f43cc1e2900235f2d8d4c38d418e0"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4393,
+        "sha256": "2c3f13093f98c3da1803cb27c3a46c9b55f5fde670daee778d0e4a6776418ca5"
+      }
+    },
+    {
+      "id": "basteleur",
+      "name": "Basteleur",
+      "author": "Keussel",
+      "source": "https://github.com/fontsource/font-files/tree/85eb16905d1b17223c4ad12f245e7677f4aa1fe5/sources/basteleur",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Moonlight",
+          "file": {
+            "name": "Basteleur-Moonlight.otf",
+            "size": 104820,
+            "sha256": "60575549ac37e51ac262871d669578c8ca4b4b49396290fc3de6b44064909ece"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "Basteleur-Bold.otf",
+            "size": 103056,
+            "sha256": "986013b9dd8b427fbca2ee494c7d6d6c1942d22ad68b8b9505c26220c982fdd5"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4495,
+        "sha256": "bf7e42d235d42957d4d081f3416c49354cc1fb21580d86ee0cf0136a58199b51"
+      }
     }
   ]
 }
