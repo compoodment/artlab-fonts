@@ -3103,6 +3103,151 @@
         "size": 4495,
         "sha256": "bf7e42d235d42957d4d081f3416c49354cc1fb21580d86ee0cf0136a58199b51"
       }
+    },
+    {
+      "id": "blaka",
+      "name": "Blaka",
+      "author": "Mohamed Gaber",
+      "source": "https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/blaka",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Blaka-Regular.ttf",
+            "size": 58104,
+            "sha256": "5cd0ff67dcfbc371c6450afffe10f6e7027ffada0c31f436beb8865e57b781a3"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4473,
+        "sha256": "94b5d5a52420a96f2b4f427bc6f56133f6ddbdfaffa17fdd29049811fc9fd64c"
+      }
+    },
+    {
+      "id": "blaka-hollow",
+      "name": "Blaka Hollow",
+      "author": "Mohamed Gaber",
+      "source": "https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/blakahollow",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BlakaHollow-Regular.ttf",
+            "size": 73852,
+            "sha256": "59cb30824e6023d454b4b44038cf44cdc9a4ad67f9795171c646c98ceb2bd542"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4473,
+        "sha256": "94b5d5a52420a96f2b4f427bc6f56133f6ddbdfaffa17fdd29049811fc9fd64c"
+      }
+    },
+    {
+      "id": "blaka-ink",
+      "name": "Blaka Ink",
+      "author": "Mohamed Gaber",
+      "source": "https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/blakaink",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BlakaInk-Regular.ttf",
+            "size": 391520,
+            "sha256": "d745f0be7cf43f4e8998834ef730b3cab22a82db19d6a1737008b7b4a87112ea"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4473,
+        "sha256": "94b5d5a52420a96f2b4f427bc6f56133f6ddbdfaffa17fdd29049811fc9fd64c"
+      }
+    },
+    {
+      "id": "avara-variable",
+      "name": "Avara Variable",
+      "author": "Raphaël Bastide, Wei Huang, Lucas Le Bihan, Jérémy Landes, Walid Bouchouchi and Chris Swithinbank",
+      "source": "https://github.com/delucis/avara-variable/tree/7148bc70bae86020b65905c9667b706574f25a96",
+      "kinds": [
+        "serif",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "AvaraVariable[wght].ttf",
+            "size": 123916,
+            "sha256": "4e77d5267fe56bed0daadbafd68b9bfc0c02b902709c1914845e0e24ccc22fb9"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "3ca1541c7938e141d9c82dd44c5e925d4399396cff1e3b1708840fff24fbbcb3"
+      }
+    },
+    {
+      "id": "rampart-one",
+      "name": "Rampart One",
+      "author": "Fontworks Inc.",
+      "source": "https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/rampartone",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "RampartOne-Regular.ttf",
+            "size": 3722352,
+            "sha256": "a4c60ee835175fa147eb483fac0dd8ff9007c37884ef77af86b0a868fa554d49"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4484,
+        "sha256": "1286896706738557c1fb98f0f66006d4ca675e475d681ca85976fd0da9daa353"
+      }
+    },
+    {
+      "id": "train-one",
+      "name": "Train One",
+      "author": "Fontworks Inc.",
+      "source": "https://github.com/google/fonts/tree/0971bed9ebd93c249db44ee5a31ec097da47fe24/ofl/trainone",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "TrainOne-Regular.ttf",
+            "size": 2152516,
+            "sha256": "07d67ad14231a4a41f0ee501b14bd6f9c7a9beada5ee6af2924114863a034623"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4481,
+        "sha256": "709f9689eabbab61e913ddc288187e7e3d09550339f7df894a909548f90af814"
+      }
     }
   ]
 }
