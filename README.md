@@ -1,14 +1,15 @@
 # Artlab fonts
 
-Fonts Artlab can download from its font list. Each folder is one family: its original font files, unchanged, its
-licence (`OFL.txt`) and `CREDITS.md` with who made it and where it came from.
+Artlab’s font browser downloads families from this repository. Each folder holds the original font files,
+a copy of their licence, and `CREDITS.md` naming the designers and upstream source.
 
-Artlab ships a catalogue that names a commit of this repository and each file's size and SHA-256. A download is
-checked against those before the font can be used, and a project that uses a font keeps its own copy, licence
-included, so it opens anywhere.
+Artlab’s catalogue pins each family to a commit and records the size and SHA-256 of every download.
+Artlab verifies those before using the font. Projects keep the font files and licence they use so they can open offline.
 
-Every font here is under the SIL Open Font License 1.1, which allows sharing it as long as its licence travels with
-it. The fonts are free to use in any artwork.
+Most families use the SIL Open Font License 1.1 (`OFL.txt`). Fungal uses the Bitstream Vera licence
+(`Bitstream-Vera.txt`). TeX Gyre Heros uses the GUST Font License (`GUST-Font-License.txt`). Its folder also
+contains the complete original GUST distribution archive. See each family’s licence for redistribution terms.
 
-To add a family: add its folder with the original files, `OFL.txt` and `CREDITS.md`, add it to `tools/build.py`,
-and run `python3 tools/build.py ARTLAB_ASSETS_FONTS DEPARTURE_MONO_ZIP` to regenerate `catalogue-entries.json`.
+To add a family, copy the original font files, the applicable licence, and credits into its own folder.
+Append an entry to `catalogue-entries.json` with the family metadata and each file’s size and SHA-256.
+Artlab pins the new entry to the commit that contains those files.
