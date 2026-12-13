@@ -3539,6 +3539,395 @@
         "size": 4473,
         "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
       }
+    },
+    {
+      "id": "agu-display",
+      "name": "Agụ Display",
+      "author": "Seun Badejo",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/agudisplay",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "AguDisplay[MORF].ttf",
+            "size": 779736,
+            "sha256": "27ed259a81a476a354abc4cf5b31717241a57db1e6bce24453729214930c96ee"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4398,
+        "sha256": "06d81dbbfab7578a8e9ec6692235c0f4e2503e62ce46c6854ae5ba28ddb72709"
+      }
+    },
+    {
+      "id": "tiny5-duo",
+      "name": "Tiny5 Duo",
+      "author": "Stefan Schmidt",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/tiny5duo",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Tiny5Duo[BLED,JITT,ROND,wdth,wght].ttf",
+            "size": 591832,
+            "sha256": "d7bb7a796691873bf0e5070bc9ff68d720be50254674ad09e56242af6381112e"
+          }
+        },
+        {
+          "style": "Italic",
+          "file": {
+            "name": "Tiny5Duo-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+            "size": 592216,
+            "sha256": "d892b8ed6c567c06ed472fb50c269da0fb13b7304c6afbbdb16506f3f03c6266"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4384,
+        "sha256": "6703ed6f050c104feed7ed56edc8cc69a9ae9303e070614ecc73bad735fc5085"
+      }
+    },
+    {
+      "id": "commissioner",
+      "name": "Commissioner",
+      "author": "Kostas Bartsokas",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/commissioner",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+            "size": 728952,
+            "sha256": "866b403dd8ab4168858e1e8fca6485eea5c3ea7b99f7342039d083f28d561912"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4395,
+        "sha256": "4b08a107309a2f4beb9e2ecc10a6af6836fdbbad4d770f4431db8b5e8f3abaa8"
+      }
+    },
+    {
+      "id": "modak",
+      "name": "Modak",
+      "author": "Ek Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/modak",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Modak-Regular.ttf",
+            "size": 650188,
+            "sha256": "9a96ba056ddcbb7d0c937c52f744ff5d71004a97689b1fd2cdbd678f314db245"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4346,
+        "sha256": "5fb0694694dc307d1eb0121689395e634b6329ff545acc53f55ad66a716b3cf1"
+      }
+    },
+    {
+      "id": "graduate-variable",
+      "name": "Graduate Variable",
+      "author": "Eduardo Tunni",
+      "source": "https://github.com/etunni/Graduate-Variable-Font/tree/d52070bbe75296208f73283dc9e6edf0ca5d0fcb",
+      "kinds": [
+        "display",
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "GRADUATE.ttf",
+            "size": 193344,
+            "sha256": "eb2e575524cc2391039f3d94c4d129bb3bbda93afd3fbeffaa45947be378a5f6"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4378,
+        "sha256": "d9110635afff7209f2c192d2d0aa32b015158d9ced52c4f55048f050795ac958"
+      }
+    },
+    {
+      "id": "cozunurluk",
+      "name": "Çözünürlük",
+      "author": "The Cozunurluk Project Authors",
+      "source": "https://github.com/serkankosemek-maker/cozunurluk/tree/62b13cf203ff2dfdec6e5150ae7606fceeaf6755",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Cozunurluk[opsz].ttf",
+            "size": 96984,
+            "sha256": "2d38c201671b7fbff96a33b0413103769ccb6b715b351cf3c825e82fac98c5ae"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4401,
+        "sha256": "3070532b5527a31d54c09720c3b3acd10681a22d55c8cdffa54c099bd0799b00"
+      }
+    },
+    {
+      "id": "medeo-pixel",
+      "name": "Medeo Pixel",
+      "author": "The Medeo Project Authors",
+      "source": "https://github.com/DNFDEVS/medeo-font/tree/99100fec4a63928150584de918ba2953c2cff4e8/fonts/MedeoPixel/variable",
+      "kinds": [
+        "pixel",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "MedeoPixel[ELSH].ttf",
+            "size": 679516,
+            "sha256": "c3b7a83f82babb4a8f3f26e0c9a3dd9b07dc9c2818227caac3777f333484236e"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4722,
+        "sha256": "b2d6011c8cea0ff4c53767ece9ca6c39bc6f562d17bdb4d60099932dd809ddfe"
+      }
+    },
+    {
+      "id": "redaction",
+      "name": "Redaction",
+      "author": "The Redaction Project Authors",
+      "source": "https://github.com/jeremymickel/Redaction/tree/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf",
+      "kinds": [
+        "serif",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Redaction-Regular.otf",
+            "size": 32676,
+            "sha256": "4a4aa3abe9e818c25cb1c32f576a33421865fbde073a5c97e4c49a24c130dc9c"
+          }
+        },
+        {
+          "style": "Italic",
+          "file": {
+            "name": "Redaction-Italic.otf",
+            "size": 34796,
+            "sha256": "6ab841b18be0336063acda0fa893f532ad7a82091f12a69db50730e5ab7ceaec"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "Redaction-Bold.otf",
+            "size": 33992,
+            "sha256": "ce569da78975366dba9a95e4115515c82494fad198051defce092bce362111a4"
+          }
+        },
+        {
+          "style": "10 Regular",
+          "file": {
+            "name": "Redaction10-Regular.otf",
+            "size": 44204,
+            "sha256": "0b640c07fa6630f16e93aada0266e6145c72d8f33954ab459192ddb126f49f4a"
+          }
+        },
+        {
+          "style": "10 Italic",
+          "file": {
+            "name": "Redaction10-Italic.otf",
+            "size": 58332,
+            "sha256": "172625cba74ad82d4896df62c8164140ea2f077799f94ffe0c19ed087cf342bf"
+          }
+        },
+        {
+          "style": "10 Bold",
+          "file": {
+            "name": "Redaction10-Bold.otf",
+            "size": 46616,
+            "sha256": "08d40966d6e3ec82fb1848e57f36917840a1960944581bc767c54ad59672df3a"
+          }
+        },
+        {
+          "style": "20 Regular",
+          "file": {
+            "name": "Redaction20-Regular.otf",
+            "size": 32816,
+            "sha256": "ec232b329ef67bba7b4ca5522b4e3d7682403df0f6dcc356e4ed5626425d1563"
+          }
+        },
+        {
+          "style": "20 Italic",
+          "file": {
+            "name": "Redaction20-Italic.otf",
+            "size": 36896,
+            "sha256": "73d7bc1717b8de07cd4450046a898312f3d62f88000c6e19c13e42da37944326"
+          }
+        },
+        {
+          "style": "20 Bold",
+          "file": {
+            "name": "Redaction20-Bold.otf",
+            "size": 33560,
+            "sha256": "b3721f259e861bea171a0c0c18e469ea2abd647523046dfdd05fc29d225ad89f"
+          }
+        },
+        {
+          "style": "35 Regular",
+          "file": {
+            "name": "Redaction35-Regular.otf",
+            "size": 28212,
+            "sha256": "da65a15c378816bcef0ffb3dcb9b55eba28d68dad2e68781257d89b4bfe48b33"
+          }
+        },
+        {
+          "style": "35 Italic",
+          "file": {
+            "name": "Redaction35-Italic.otf",
+            "size": 29508,
+            "sha256": "f74adf555fd33f7b4d68586d474c3f27ad3f98bec19e78ebfcf070554976bfab"
+          }
+        },
+        {
+          "style": "35 Bold",
+          "file": {
+            "name": "Redaction35-Bold.otf",
+            "size": 28572,
+            "sha256": "b1e240bb44aee0a71d93dd00dd2cc80f631fe48c1a5eef4a62e1401150bc4656"
+          }
+        },
+        {
+          "style": "50 Regular",
+          "file": {
+            "name": "Redaction50-Regular.otf",
+            "size": 26216,
+            "sha256": "5251fc515d9b38b87bef856484dc31d297812e1ee6728381063e06560fe4dd47"
+          }
+        },
+        {
+          "style": "50 Italic",
+          "file": {
+            "name": "Redaction50-Italic.otf",
+            "size": 27444,
+            "sha256": "78d8320c40938cdef11e50133f2a942ee1351803fbcc9057d40985e1e55d8379"
+          }
+        },
+        {
+          "style": "50 Bold",
+          "file": {
+            "name": "Redaction50-Bold.otf",
+            "size": 26404,
+            "sha256": "5b914d9133893c3d930fc637cd5262e6b66ce613543ba6c189e02c1f68a9bdc3"
+          }
+        },
+        {
+          "style": "70 Regular",
+          "file": {
+            "name": "Redaction70-Regular.otf",
+            "size": 24408,
+            "sha256": "133d423f003d814801ffc04d017978f9fcde99b038b913df92d57fa0f39cf898"
+          }
+        },
+        {
+          "style": "70 Italic",
+          "file": {
+            "name": "Redaction70-Italic.otf",
+            "size": 25740,
+            "sha256": "d6602419a20501ce7f86c56800afa689d3e44fbf25e28f74e500be867fbaedc0"
+          }
+        },
+        {
+          "style": "70 Bold",
+          "file": {
+            "name": "Redaction70-Bold.otf",
+            "size": 24648,
+            "sha256": "d70de7ffe40a623e31fa5370bae15beec81277b48110b42e4881b3c93d3fa86b"
+          }
+        },
+        {
+          "style": "100 Regular",
+          "file": {
+            "name": "Redaction100-Regular.otf",
+            "size": 21872,
+            "sha256": "c4ac48e281a4d520449165b0a894b2f60a7f98333ab30d22e46edca6f41195fd"
+          }
+        },
+        {
+          "style": "100 Italic",
+          "file": {
+            "name": "Redaction100-Italic.otf",
+            "size": 21892,
+            "sha256": "8bdec87e41e76a83afb1f26487ffc793cc6792d3a926542be87d84fa4a5c8610"
+          }
+        },
+        {
+          "style": "100 Bold",
+          "file": {
+            "name": "Redaction100-Bold.otf",
+            "size": 22456,
+            "sha256": "bd07a787b302cbc1b705ac0486809d2bc30109cff9da14113cab930d0f1da737"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4393,
+        "sha256": "9452e402b3be981ff5aaeda57ad0fa37d05bafd4ff23a661a18d5750f331d992"
+      }
+    },
+    {
+      "id": "trickster",
+      "name": "Trickster",
+      "author": "Jean-Baptiste Morizot (Velvetyne)",
+      "source": "https://github.com/velvetyne/Trickster/blob/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Trickster-Reg.otf",
+            "size": 58524,
+            "sha256": "c28b8fbf3b5fa2d587526be3ac20899ee404de51544d1cd58c8986f7d2f75a7b"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c"
+      }
     }
   ]
 }

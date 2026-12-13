@@ -1,0 +1,270 @@
+{
+ "families": [
+  {
+   "id": "agu-display",
+   "name": "Agụ Display",
+   "author": "Seun Badejo",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/agudisplay",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/agudisplay/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "AguDisplay[MORF].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/agudisplay/AguDisplay[MORF].ttf"
+    }
+   ]
+  },
+  {
+   "id": "tiny5-duo",
+   "name": "Tiny5 Duo",
+   "author": "Stefan Schmidt",
+   "kinds": [
+    "display",
+    "pixel"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/tiny5duo",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tiny5duo/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Tiny5Duo[BLED,JITT,ROND,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tiny5duo/Tiny5Duo[BLED,JITT,ROND,wdth,wght].ttf"
+    },
+    {
+     "style": "Italic",
+     "name": "Tiny5Duo-Italic[BLED,JITT,ROND,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tiny5duo/Tiny5Duo-Italic[BLED,JITT,ROND,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "commissioner",
+   "name": "Commissioner",
+   "author": "Kostas Bartsokas",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/commissioner",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/commissioner/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/commissioner/Commissioner[FLAR,VOLM,slnt,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "modak",
+   "name": "Modak",
+   "author": "Ek Type",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/modak",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/modak/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Modak-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/modak/Modak-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "graduate-variable",
+   "name": "Graduate Variable",
+   "author": "Eduardo Tunni",
+   "kinds": [
+    "display",
+    "serif"
+   ],
+   "source": "https://github.com/etunni/Graduate-Variable-Font/tree/d52070bbe75296208f73283dc9e6edf0ca5d0fcb",
+   "licence": "https://raw.githubusercontent.com/etunni/Graduate-Variable-Font/d52070bbe75296208f73283dc9e6edf0ca5d0fcb/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "GRADUATE.ttf",
+     "from": "https://raw.githubusercontent.com/etunni/Graduate-Variable-Font/d52070bbe75296208f73283dc9e6edf0ca5d0fcb/fonts/variable/GRADUATE.ttf"
+    }
+   ]
+  },
+  {
+   "id": "cozunurluk",
+   "name": "Çözünürlük",
+   "author": "The Cozunurluk Project Authors",
+   "kinds": [
+    "display",
+    "pixel"
+   ],
+   "source": "https://github.com/serkankosemek-maker/cozunurluk/tree/62b13cf203ff2dfdec6e5150ae7606fceeaf6755",
+   "licence": "https://raw.githubusercontent.com/serkankosemek-maker/cozunurluk/62b13cf203ff2dfdec6e5150ae7606fceeaf6755/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Cozunurluk[opsz].ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/cozunurluk/62b13cf203ff2dfdec6e5150ae7606fceeaf6755/fonts/ttf/Cozunurluk[opsz].ttf"
+    }
+   ]
+  },
+  {
+   "id": "medeo-pixel",
+   "name": "Medeo Pixel",
+   "author": "The Medeo Project Authors",
+   "kinds": [
+    "pixel",
+    "display"
+   ],
+   "source": "https://github.com/DNFDEVS/medeo-font/tree/99100fec4a63928150584de918ba2953c2cff4e8/fonts/MedeoPixel/variable",
+   "credit": "Built on Vercel's Geist, also under the OFL.",
+   "licence": "https://raw.githubusercontent.com/DNFDEVS/medeo-font/99100fec4a63928150584de918ba2953c2cff4e8/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "MedeoPixel[ELSH].ttf",
+     "from": "https://raw.githubusercontent.com/DNFDEVS/medeo-font/99100fec4a63928150584de918ba2953c2cff4e8/fonts/MedeoPixel/variable/MedeoPixel[ELSH].ttf"
+    }
+   ]
+  },
+  {
+   "id": "redaction",
+   "name": "Redaction",
+   "author": "The Redaction Project Authors",
+   "kinds": [
+    "serif",
+    "display"
+   ],
+   "source": "https://github.com/jeremymickel/Redaction/tree/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf",
+   "credit": "Seven levels of degradation, from Redaction to Redaction 100, each in three styles.",
+   "licence": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Redaction-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction-Regular.otf"
+    },
+    {
+     "style": "Italic",
+     "name": "Redaction-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction-Italic.otf"
+    },
+    {
+     "style": "Bold",
+     "name": "Redaction-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction-Bold.otf"
+    },
+    {
+     "style": "10 Regular",
+     "name": "Redaction10-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction10-Regular.otf"
+    },
+    {
+     "style": "10 Italic",
+     "name": "Redaction10-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction10-Italic.otf"
+    },
+    {
+     "style": "10 Bold",
+     "name": "Redaction10-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction10-Bold.otf"
+    },
+    {
+     "style": "20 Regular",
+     "name": "Redaction20-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction20-Regular.otf"
+    },
+    {
+     "style": "20 Italic",
+     "name": "Redaction20-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction20-Italic.otf"
+    },
+    {
+     "style": "20 Bold",
+     "name": "Redaction20-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction20-Bold.otf"
+    },
+    {
+     "style": "35 Regular",
+     "name": "Redaction35-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction35-Regular.otf"
+    },
+    {
+     "style": "35 Italic",
+     "name": "Redaction35-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction35-Italic.otf"
+    },
+    {
+     "style": "35 Bold",
+     "name": "Redaction35-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction35-Bold.otf"
+    },
+    {
+     "style": "50 Regular",
+     "name": "Redaction50-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction50-Regular.otf"
+    },
+    {
+     "style": "50 Italic",
+     "name": "Redaction50-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction50-Italic.otf"
+    },
+    {
+     "style": "50 Bold",
+     "name": "Redaction50-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction50-Bold.otf"
+    },
+    {
+     "style": "70 Regular",
+     "name": "Redaction70-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction70-Regular.otf"
+    },
+    {
+     "style": "70 Italic",
+     "name": "Redaction70-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction70-Italic.otf"
+    },
+    {
+     "style": "70 Bold",
+     "name": "Redaction70-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction70-Bold.otf"
+    },
+    {
+     "style": "100 Regular",
+     "name": "Redaction100-Regular.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction100-Regular.otf"
+    },
+    {
+     "style": "100 Italic",
+     "name": "Redaction100-Italic.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction100-Italic.otf"
+    },
+    {
+     "style": "100 Bold",
+     "name": "Redaction100-Bold.otf",
+     "from": "https://raw.githubusercontent.com/jeremymickel/Redaction/d6d5404e094773468db8fe07069c8e681949790c/fonts/otf/Redaction100-Bold.otf"
+    }
+   ]
+  },
+  {
+   "id": "trickster",
+   "name": "Trickster",
+   "author": "Jean-Baptiste Morizot (Velvetyne)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/velvetyne/Trickster/blob/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf",
+   "credit": "© Jean-Baptiste Morizot, as the font file itself records. Jester, also in this list, is its fork.",
+   "licence": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Trickster-Reg.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/Trickster/751b1fa5fd5293614d0eb4df4962ec195fa243ab/fonts/Trickster-Reg.otf"
+    }
+   ]
+  }
+ ]
+}
