@@ -3248,6 +3248,297 @@
         "size": 4481,
         "sha256": "709f9689eabbab61e913ddc288187e7e3d09550339f7df894a909548f90af814"
       }
+    },
+    {
+      "id": "adaxi",
+      "name": "Adaxi",
+      "author": "La Scuola Open Source",
+      "source": "https://github.com/lascuolaopensource/bca-font-Adaxi/tree/8ac68074589ec2c0af2073b6cb725b31b29ca1b0",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "ADAXI.ttf",
+            "size": 39796,
+            "sha256": "e329824efac3517f4f9b07ff633ee606af279f0d93ffe48596ea76994990ca07"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4373,
+        "sha256": "15343cc1a37cd973b3529e1f47a43ca87e69a4739f2421382b9b99265d69debc"
+      }
+    },
+    {
+      "id": "q-sci",
+      "name": "Q-Sci",
+      "author": "La Scuola Open Source",
+      "source": "https://github.com/lascuolaopensource/xyz-loropiceno-font-Q-Sci/tree/c5eadf66a51cc3f9b8dce3609dc160c963cb0170",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "QSci-Regular.otf",
+            "size": 10224,
+            "sha256": "e5833f9aef03f4b17a616226970e3f18fb107c70f8fc82ec42ec173910420ca9"
+          }
+        },
+        {
+          "style": "Black",
+          "file": {
+            "name": "QSci-Black.otf",
+            "size": 8992,
+            "sha256": "aee5af2e98ce4d24c889c30c343590943965fca9a074d638e7481d6185d845cb"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4373,
+        "sha256": "ea7dd0c90a9c248a5956833ecfaf1cdd860e8fcbbabb6064d54fca822b536a62"
+      }
+    },
+    {
+      "id": "trivulzio-quill",
+      "name": "Trivulzio Quill",
+      "author": "Qiaomu Fonts contributors",
+      "source": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/trivulzio-quill.zip",
+      "kinds": [
+        "script",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "TrivulzioQuill-Regular.ttf",
+            "size": 143924,
+            "sha256": "b8dfb62262ae67a992feba47765b2be69a15a24f695310f576761c09e1288dd2"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4389,
+        "sha256": "ce719316a8e951468e3cb6d16f8fbce0dc786434eb9d24da9b5535afb0396bbd"
+      }
+    },
+    {
+      "id": "arles-letter",
+      "name": "Arles Letter",
+      "author": "Qiaomu Fonts contributors",
+      "source": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/arles-letter.zip",
+      "kinds": [
+        "script",
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "ArlesLetter-Regular.ttf",
+            "size": 125788,
+            "sha256": "fde1343e1782f2aa15b609f857e2e3176ea67e382784988952de5b9f4df84431"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4389,
+        "sha256": "ce719316a8e951468e3cb6d16f8fbce0dc786434eb9d24da9b5535afb0396bbd"
+      }
+    },
+    {
+      "id": "tourney",
+      "name": "Tourney",
+      "author": "Tyler Finck, ETC",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/tourney",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Tourney[wdth,wght].ttf",
+            "size": 163380,
+            "sha256": "ee686a1a657ca9397d4d1e9ba3ada1c10a5d9b6da53aeb94411cd62b1b793377"
+          }
+        },
+        {
+          "style": "Italic",
+          "file": {
+            "name": "Tourney-Italic[wdth,wght].ttf",
+            "size": 170280,
+            "sha256": "038c789a1ec5be0e935b8a7ad7de6cec7bd0ed8e54cd82f2c95478f54b0744ce"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4393,
+        "sha256": "8e4050fb74972d5c2021517f5c9bb7d60af585a36e967fa61762225ed77abae1"
+      }
+    },
+    {
+      "id": "jaro",
+      "name": "Jaro",
+      "author": "The Jaro Project Authors",
+      "source": "https://github.com/googlefonts/Jaro/tree/51096c4f8e9e0076709d509b905741470beb972d",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Jaro[opsz].ttf",
+            "size": 145616,
+            "sha256": "38d50e38a6fb082069984b363eb0a9280fc6a5e7f8a69fce2afce52bb6bc9670"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4406,
+        "sha256": "0072c96dc8ffe3207285f28cc622ecbd6938372e476bc232a2d03bd404250869"
+      }
+    },
+    {
+      "id": "grenze-gotisch",
+      "name": "Grenze Gotisch",
+      "author": "Omnibus-Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/grenzegotisch",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "GrenzeGotisch[wght].ttf",
+            "size": 193492,
+            "sha256": "701b299d8dc002a2b4bea2ff0f1272c0e4081a2835914354804565c410d0c637"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4402,
+        "sha256": "bca29af2c3c9e142d11f523f414902ab8fb9ab8ffa3c34c63b6b72aa4e7d6acc"
+      }
+    },
+    {
+      "id": "alien-block",
+      "name": "Alien Block",
+      "author": "Kensuke Uchida",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/alienblock",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "AlienBlock-Regular.ttf",
+            "size": 35344,
+            "sha256": "377e2a998a5b19cd937ab37483a31b17b5b52434c5065ba6751d7a9f38f75a4b"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4393,
+        "sha256": "c603ca21fa5822972e3e60a780dadb7ba7494cd4f69227dd098172f5cd6b9108"
+      }
+    },
+    {
+      "id": "aref-ruqaa-ink",
+      "name": "Aref Ruqaa Ink",
+      "author": "Abdullah Aref, Khaled Hosny, Hermann Zapf",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/arefruqaaink",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "ArefRuqaaInk-Regular.ttf",
+            "size": 568056,
+            "sha256": "0415c2410b1e453f5d0ea0db114fb95d01f65ba2e9e2dc4ae67c5fb73c33e863"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "ArefRuqaaInk-Bold.ttf",
+            "size": 631016,
+            "sha256": "601b5c607e7e20e7957673b92947d35eb87620cd406214037a140695221c31b4"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4463,
+        "sha256": "c5211cc6a0eb32a23608076d74585942dc4d9a738357cfe40b7dddcee1442f33"
+      }
+    },
+    {
+      "id": "lemonada",
+      "name": "Lemonada",
+      "author": "Mohamed Gaber, Eduardo Tunni",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/lemonada",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Lemonada[wght].ttf",
+            "size": 189204,
+            "sha256": "84134e9e1da7d593839073157980a4d38296d2be10b61469a8f3169204959ad9"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4479,
+        "sha256": "d8a8801a55cbc8eeaab7dc9396c4491d60cc7e4ecb2501c6f8282754d743fc2a"
+      }
+    },
+    {
+      "id": "cairo-play",
+      "name": "Cairo Play",
+      "author": "Mohamed Gaber",
+      "source": "https://github.com/Gue3bara/Cairo/tree/73d16933c6a0f341c27a69e401da83dcb0d53114",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "CairoPlay[slnt,wght].ttf",
+            "size": 608152,
+            "sha256": "2c275b43ace54233a0960c3aa1d05b4e9e0e396a501cd3f8d446b16cc3362745"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4473,
+        "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
+      }
     }
   ]
 }

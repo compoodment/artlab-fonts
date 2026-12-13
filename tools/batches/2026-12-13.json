@@ -1,0 +1,227 @@
+{
+ "families": [
+  {
+   "id": "adaxi",
+   "name": "Adaxi",
+   "author": "La Scuola Open Source",
+   "kinds": [
+    "display",
+    "pixel"
+   ],
+   "source": "https://github.com/lascuolaopensource/bca-font-Adaxi/tree/8ac68074589ec2c0af2073b6cb725b31b29ca1b0",
+   "credit": "Designed together at the Bari Città Aperta XYZ workshop, 2025.",
+   "licence": "https://raw.githubusercontent.com/lascuolaopensource/bca-font-Adaxi/8ac68074589ec2c0af2073b6cb725b31b29ca1b0/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ADAXI.ttf",
+     "from": "https://raw.githubusercontent.com/lascuolaopensource/bca-font-Adaxi/8ac68074589ec2c0af2073b6cb725b31b29ca1b0/fonts/ttf/ADAXI.ttf"
+    }
+   ]
+  },
+  {
+   "id": "q-sci",
+   "name": "Q-Sci",
+   "author": "La Scuola Open Source",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/lascuolaopensource/xyz-loropiceno-font-Q-Sci/tree/c5eadf66a51cc3f9b8dce3609dc160c963cb0170",
+   "credit": "Designed together at the Fare, sapere, diventare XYZ workshop in Loro Piceno, 2026.",
+   "licence": "https://raw.githubusercontent.com/lascuolaopensource/xyz-loropiceno-font-Q-Sci/c5eadf66a51cc3f9b8dce3609dc160c963cb0170/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "QSci-Regular.otf",
+     "from": "https://raw.githubusercontent.com/lascuolaopensource/xyz-loropiceno-font-Q-Sci/c5eadf66a51cc3f9b8dce3609dc160c963cb0170/fonts/otf/QSci-Regular.otf"
+    },
+    {
+     "style": "Black",
+     "name": "QSci-Black.otf",
+     "from": "https://raw.githubusercontent.com/lascuolaopensource/xyz-loropiceno-font-Q-Sci/c5eadf66a51cc3f9b8dce3609dc160c963cb0170/fonts/otf/QSci-Black.otf"
+    }
+   ]
+  },
+  {
+   "id": "trivulzio-quill",
+   "name": "Trivulzio Quill",
+   "author": "Qiaomu Fonts contributors",
+   "kinds": [
+    "script",
+    "display"
+   ],
+   "source": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/trivulzio-quill.zip",
+   "credit": "New outlines informed by historical manuscript images; the archive's docs/sources.md names them.",
+   "licence": {
+    "zip": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/trivulzio-quill.zip",
+    "member": "trivulzio-quill/OFL.txt"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "TrivulzioQuill-Regular.ttf",
+     "from": {
+      "zip": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/trivulzio-quill.zip",
+      "member": "trivulzio-quill/fonts/ttf/TrivulzioQuill-Regular.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "arles-letter",
+   "name": "Arles Letter",
+   "author": "Qiaomu Fonts contributors",
+   "kinds": [
+    "script",
+    "display"
+   ],
+   "source": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/arles-letter.zip",
+   "credit": "New outlines informed by historical manuscript images; the archive's docs/sources.md names them.",
+   "licence": {
+    "zip": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/arles-letter.zip",
+    "member": "arles-letter/OFL.txt"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ArlesLetter-Regular.ttf",
+     "from": {
+      "zip": "https://github.com/joeseesun/qiaomu-fonts/releases/download/v1.1.0/arles-letter.zip",
+      "member": "arles-letter/fonts/ttf/ArlesLetter-Regular.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tourney",
+   "name": "Tourney",
+   "author": "Tyler Finck, ETC",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/tourney",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tourney/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Tourney[wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tourney/Tourney[wdth,wght].ttf"
+    },
+    {
+     "style": "Italic",
+     "name": "Tourney-Italic[wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/tourney/Tourney-Italic[wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "jaro",
+   "name": "Jaro",
+   "author": "The Jaro Project Authors",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/googlefonts/Jaro/tree/51096c4f8e9e0076709d509b905741470beb972d",
+   "credit": "Inspired by the work of Jaroslav Benda.",
+   "licence": "https://raw.githubusercontent.com/googlefonts/Jaro/51096c4f8e9e0076709d509b905741470beb972d/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jaro[opsz].ttf",
+     "from": "https://raw.githubusercontent.com/googlefonts/Jaro/51096c4f8e9e0076709d509b905741470beb972d/fonts/variable/Jaro%5Bopsz%5D.ttf"
+    }
+   ]
+  },
+  {
+   "id": "grenze-gotisch",
+   "name": "Grenze Gotisch",
+   "author": "Omnibus-Type",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/grenzegotisch",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/grenzegotisch/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "GrenzeGotisch[wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/grenzegotisch/GrenzeGotisch%5Bwght%5D.ttf"
+    }
+   ]
+  },
+  {
+   "id": "alien-block",
+   "name": "Alien Block",
+   "author": "Kensuke Uchida",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/alienblock",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/alienblock/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "AlienBlock-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/alienblock/AlienBlock-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "aref-ruqaa-ink",
+   "name": "Aref Ruqaa Ink",
+   "author": "Abdullah Aref, Khaled Hosny, Hermann Zapf",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/arefruqaaink",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/arefruqaaink/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ArefRuqaaInk-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/arefruqaaink/ArefRuqaaInk-Regular.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "ArefRuqaaInk-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/arefruqaaink/ArefRuqaaInk-Bold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "lemonada",
+   "name": "Lemonada",
+   "author": "Mohamed Gaber, Eduardo Tunni",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/lemonada",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/lemonada/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Lemonada[wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/lemonada/Lemonada%5Bwght%5D.ttf"
+    }
+   ]
+  },
+  {
+   "id": "cairo-play",
+   "name": "Cairo Play",
+   "author": "Mohamed Gaber",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/Gue3bara/Cairo/tree/73d16933c6a0f341c27a69e401da83dcb0d53114",
+   "credit": "The colour variant of Cairo, which extends Titillium Web.",
+   "licence": "https://raw.githubusercontent.com/Gue3bara/Cairo/73d16933c6a0f341c27a69e401da83dcb0d53114/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "CairoPlay[slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/Gue3bara/Cairo/73d16933c6a0f341c27a69e401da83dcb0d53114/fonts/CairoPlay/variable/CairoPlay%5Bslnt,wght%5D.ttf"
+    }
+   ]
+  }
+ ]
+}

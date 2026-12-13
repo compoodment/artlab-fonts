@@ -13,3 +13,8 @@ contains the complete original GUST distribution archive. See each family’s li
 To add a family, copy the original font files, the applicable licence, and credits into its own folder.
 Append an entry to `catalogue-entries.json` with the family metadata and each file’s size and SHA-256.
 Artlab pins the new entry to the commit that contains those files.
+
+For OFL families from pinned sources, `tools/add_family.py tools/batches/FILE.json` does both steps: it downloads each
+file and the licence from a pinned commit or tagged release (also from inside a release archive), writes the folder
+with `OFL.txt` and `CREDITS.md`, refuses a licence that isn't the OFL, and appends the entries. A family under another
+licence is still added by hand.
