@@ -1,0 +1,217 @@
+{
+ "families": [
+  {
+   "id": "bashful",
+   "name": "Bashful",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/bashful",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/bashful/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-BashfulVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/bashful/variable/TMT-BashfulVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "that-then-this",
+   "name": "That Then This",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/that-then-this",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/that-then-this/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-ThatThenThisVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/that-then-this/variable/TMT-ThatThenThisVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "nls-display-1968",
+   "name": "NLS Display 1968",
+   "author": "The Swarm",
+   "source": "https://github.com/gondwanagenesis/the-mother-of-all-fonts/tree/d7d48daa1ead1458daf99ba401e3f5e01d107bed",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/gondwanagenesis/the-mother-of-all-fonts/d7d48daa1ead1458daf99ba401e3f5e01d107bed/OFL.txt",
+   "faces": [
+    {
+     "style": "All Caps",
+     "name": "NLS-Display-1968-AllCaps.ttf",
+     "from": "https://raw.githubusercontent.com/gondwanagenesis/the-mother-of-all-fonts/d7d48daa1ead1458daf99ba401e3f5e01d107bed/Fonts/NLS-Display-1968-AllCaps.ttf"
+    },
+    {
+     "style": "Humanist",
+     "name": "NLS-Display-1968-Humanist.ttf",
+     "from": "https://raw.githubusercontent.com/gondwanagenesis/the-mother-of-all-fonts/d7d48daa1ead1458daf99ba401e3f5e01d107bed/Fonts/NLS-Display-1968-Humanist.ttf"
+    },
+    {
+     "style": "Small Caps",
+     "name": "NLS-Display-1968-SmallCaps.ttf",
+     "from": "https://raw.githubusercontent.com/gondwanagenesis/the-mother-of-all-fonts/d7d48daa1ead1458daf99ba401e3f5e01d107bed/Fonts/NLS-Display-1968-SmallCaps.ttf"
+    }
+   ]
+  },
+  {
+   "id": "punctum",
+   "name": "Punctum",
+   "author": "The Punctum Project Authors (sundyme)",
+   "source": "https://github.com/sundyme/punctum/tree/8c04c4717bb48e27417c890393580d59ef706c08",
+   "kinds": [
+    "pixel"
+   ],
+   "licence": "https://raw.githubusercontent.com/sundyme/punctum/8c04c4717bb48e27417c890393580d59ef706c08/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Punctum[ROND,wght].ttf",
+     "from": "https://raw.githubusercontent.com/sundyme/punctum/8c04c4717bb48e27417c890393580d59ef706c08/fonts/Punctum[ROND,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "kobata",
+   "name": "Kobata",
+   "author": "Ariel Martín Pérez",
+   "source": "https://gitlab.com/arielmartinperez/kobata/-/tree/78c431026b280294633ac96bee4341b5dcbe2fd2",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://gitlab.com/arielmartinperez/kobata/-/raw/78c431026b280294633ac96bee4341b5dcbe2fd2/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "KobataGX.ttf",
+     "from": "https://gitlab.com/arielmartinperez/kobata/-/raw/78c431026b280294633ac96bee4341b5dcbe2fd2/fonts/variable/KobataGX.ttf"
+    }
+   ]
+  },
+  {
+   "id": "ouroboros",
+   "name": "Ouroboros",
+   "author": "Ariel Martín Pérez (Velvetyne)",
+   "source": "https://gitlab.com/velvetyne/ouroboros/-/tree/660bf83a5c6c5f3d500173e80fe51f74c046fdc2",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://gitlab.com/velvetyne/ouroboros/-/raw/660bf83a5c6c5f3d500173e80fe51f74c046fdc2/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Ouroboros-Regular.otf",
+     "from": "https://gitlab.com/velvetyne/ouroboros/-/raw/660bf83a5c6c5f3d500173e80fe51f74c046fdc2/fonts/Ouroboros-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "interlope",
+   "name": "Interlope",
+   "author": "Gabriel Dubourg (Velvetyne)",
+   "source": "https://gitlab.com/velvetyne/interlope/-/tree/1b7c0ef818ae62620c749de80ac35a05b04ba9bc",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://gitlab.com/velvetyne/interlope/-/raw/1b7c0ef818ae62620c749de80ac35a05b04ba9bc/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Interlope-Regular.ttf",
+     "from": "https://gitlab.com/velvetyne/interlope/-/raw/1b7c0ef818ae62620c749de80ac35a05b04ba9bc/font/ttf/Interlope-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "baltimore-oak-leaf-1832",
+   "name": "Baltimore Oak Leaf 1832",
+   "author": "Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/baltimore-oak-leaf-1832",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/baltimore-oak-leaf-1832/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BaltimoreOakLeaf1832-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/baltimore-oak-leaf-1832/fonts/BaltimoreOakLeaf1832-Regular.ttf"
+    }
+   ],
+   "credit": "Also offered under the MIT License at its source."
+  },
+  {
+   "id": "milonga",
+   "name": "Milonga",
+   "author": "Impallari Type",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/milonga",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/milonga/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Milonga-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/milonga/Milonga-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "dabir",
+   "name": "Dabir",
+   "author": "Amin Abedi",
+   "source": "https://github.com/aminabedi68/Dabir/tree/a25f110f12723f70ccca862e78bcbbe431376990",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/aminabedi68/Dabir/a25f110f12723f70ccca862e78bcbbe431376990/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Dabir-VF.ttf",
+     "from": "https://raw.githubusercontent.com/aminabedi68/Dabir/a25f110f12723f70ccca862e78bcbbe431376990/Font/Dabir-VF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "jgs",
+   "name": "Jgs",
+   "author": "Adel Faure (Velvetyne)",
+   "source": "https://gitlab.com/velvetyne/jgs/-/tree/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040",
+   "kinds": [
+    "pixel"
+   ],
+   "licence": "https://gitlab.com/velvetyne/jgs/-/raw/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040/LICENSE",
+   "faces": [
+    {
+     "style": "5",
+     "name": "jgs5.ttf",
+     "from": "https://gitlab.com/velvetyne/jgs/-/raw/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040/fonts/jgs5.ttf"
+    },
+    {
+     "style": "7",
+     "name": "jgs7.ttf",
+     "from": "https://gitlab.com/velvetyne/jgs/-/raw/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040/fonts/jgs7.ttf"
+    },
+    {
+     "style": "9",
+     "name": "jgs9.ttf",
+     "from": "https://gitlab.com/velvetyne/jgs/-/raw/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040/fonts/jgs9.ttf"
+    },
+    {
+     "style": "Font",
+     "name": "jgs_Font.ttf",
+     "from": "https://gitlab.com/velvetyne/jgs/-/raw/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040/fonts/jgs_Font.ttf"
+    }
+   ]
+  }
+ ]
+}

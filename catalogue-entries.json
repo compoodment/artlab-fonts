@@ -5001,6 +5001,310 @@
         "size": 11325,
         "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
       }
+    },
+    {
+      "id": "bashful",
+      "name": "Bashful",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/bashful",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-BashfulVF.ttf",
+            "size": 6524,
+            "sha256": "ed76d38d7693272ec321543fe426262e6fff3ed4643979cb55e5b40b54adc6de"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4400,
+        "sha256": "c479104be45d07bf7329ce4217fc781423f235fd1227b709f795febde6eadc8b"
+      }
+    },
+    {
+      "id": "that-then-this",
+      "name": "That Then This",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/that-then-this",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-ThatThenThisVF.ttf",
+            "size": 8312,
+            "sha256": "87cc6d6a614d413f8c63ea5c5a996577591ca1ebab4e133916aff2d6db1dd033"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4407,
+        "sha256": "ef7692c63e2a00e669313c34b9aaca4138606a4703a2380dfe93c27685471a0b"
+      }
+    },
+    {
+      "id": "nls-display-1968",
+      "name": "NLS Display 1968",
+      "author": "The Swarm",
+      "source": "https://github.com/gondwanagenesis/the-mother-of-all-fonts/tree/d7d48daa1ead1458daf99ba401e3f5e01d107bed",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "All Caps",
+          "file": {
+            "name": "NLS-Display-1968-AllCaps.ttf",
+            "size": 262176,
+            "sha256": "41b765edc5eafc620f3d19f57d4706b85aa7c2624f7ae2ffd40cf1bfb8fb4f62"
+          }
+        },
+        {
+          "style": "Humanist",
+          "file": {
+            "name": "NLS-Display-1968-Humanist.ttf",
+            "size": 260440,
+            "sha256": "3d64ec92492f4e0f833908c1aafb93c69e1eae7b0b7d7582b4fbb0b6d4cd52ac"
+          }
+        },
+        {
+          "style": "Small Caps",
+          "file": {
+            "name": "NLS-Display-1968-SmallCaps.ttf",
+            "size": 258884,
+            "sha256": "85add7ca2c0c33d00264134ffaf586b7802fe950f1037bae7686f340618b66d9"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4356,
+        "sha256": "ba1931e0953f7eea23b101bd647cc73d4953ff1e9810815372473cd6776617a8"
+      }
+    },
+    {
+      "id": "punctum",
+      "name": "Punctum",
+      "author": "The Punctum Project Authors (sundyme)",
+      "source": "https://github.com/sundyme/punctum/tree/8c04c4717bb48e27417c890393580d59ef706c08",
+      "kinds": [
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Punctum[ROND,wght].ttf",
+            "size": 261856,
+            "sha256": "77c2b613022bd5233387ab9498c2a3b10d3d7a8eb756a7041f10bb10507ea60b"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4385,
+        "sha256": "eb4cc53f34c939b2e634bdad08d6f5591634498b796142dd12fe557fea4decac"
+      }
+    },
+    {
+      "id": "kobata",
+      "name": "Kobata",
+      "author": "Ariel Martín Pérez",
+      "source": "https://gitlab.com/arielmartinperez/kobata/-/tree/78c431026b280294633ac96bee4341b5dcbe2fd2",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "KobataGX.ttf",
+            "size": 54292,
+            "sha256": "1e1618454c19f08d9380ffeecc61fa816b98e59eeae5570c0914da68a661b0b5"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4513,
+        "sha256": "9eef088d07f0441eabf58867d3b74f5bdcbf9ac06360bdcc336796baa6310bf8"
+      }
+    },
+    {
+      "id": "ouroboros",
+      "name": "Ouroboros",
+      "author": "Ariel Martín Pérez (Velvetyne)",
+      "source": "https://gitlab.com/velvetyne/ouroboros/-/tree/660bf83a5c6c5f3d500173e80fe51f74c046fdc2",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Ouroboros-Regular.otf",
+            "size": 177028,
+            "sha256": "85c40655bc9da958d08834a2f6416447df8c38be6b082dad9680c970e1771194"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4522,
+        "sha256": "831192f200a2f06f09edb8113088b045b3e0cae32c6340e1bf84b62e994d4567"
+      }
+    },
+    {
+      "id": "interlope",
+      "name": "Interlope",
+      "author": "Gabriel Dubourg (Velvetyne)",
+      "source": "https://gitlab.com/velvetyne/interlope/-/tree/1b7c0ef818ae62620c749de80ac35a05b04ba9bc",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Interlope-Regular.ttf",
+            "size": 466040,
+            "sha256": "3c40d76173e77b1d6cebb6de1f69de2b2e8390de5609603b030eb4706b0e1158"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4506,
+        "sha256": "2bf34f1841f5f8ba764f3a71daa6ff58544e0f2b594cacc1f2030740ac06bf57"
+      }
+    },
+    {
+      "id": "baltimore-oak-leaf-1832",
+      "name": "Baltimore Oak Leaf 1832",
+      "author": "Harold Lehmann (Font Revival)",
+      "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/baltimore-oak-leaf-1832",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BaltimoreOakLeaf1832-Regular.ttf",
+            "size": 120868,
+            "sha256": "3dcf93dec4a0e05fc039926884fa1d65a41940296b8e4ccbf08c61badb73a40c"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4337,
+        "sha256": "66d4e4f127097de3a1852725acc0ce1505499acb93495e378754037094b58c7e"
+      }
+    },
+    {
+      "id": "milonga",
+      "name": "Milonga",
+      "author": "Impallari Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/milonga",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Milonga-Regular.ttf",
+            "size": 209948,
+            "sha256": "202ce337fad18b3d542af04e6dbd76a19b47c00c88d15b7555cef54e1818e383"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4648,
+        "sha256": "3997621a219c7758e31dbafdd3cbd2bcb0b6144a41d1ca068d04dbcc4bafcde6"
+      }
+    },
+    {
+      "id": "dabir",
+      "name": "Dabir",
+      "author": "Amin Abedi",
+      "source": "https://github.com/aminabedi68/Dabir/tree/a25f110f12723f70ccca862e78bcbbe431376990",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Dabir-VF.ttf",
+            "size": 154640,
+            "sha256": "77374fc9f3d6dbc3335c50c0f6acb33f017e4d16bd71bd74cd9c88148155db48"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4389,
+        "sha256": "addd29c9893cdc467c749436d9e0b519a5c81fb5c5e26b9838b72ebf66997c40"
+      }
+    },
+    {
+      "id": "jgs",
+      "name": "Jgs",
+      "author": "Adel Faure (Velvetyne)",
+      "source": "https://gitlab.com/velvetyne/jgs/-/tree/b1fe344c6ab4cb97aa9ceb09ba3b6056f826b040",
+      "kinds": [
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "5",
+          "file": {
+            "name": "jgs5.ttf",
+            "size": 25448,
+            "sha256": "caf0391f4ff4c6a4a1512e78843c4969b88a8b32c5dae7a93fe691964c2db6dc"
+          }
+        },
+        {
+          "style": "7",
+          "file": {
+            "name": "jgs7.ttf",
+            "size": 26152,
+            "sha256": "bcfc718af12bb33b4bdc9cfed967769b371cebdae8143fc244e5676c290bdeaf"
+          }
+        },
+        {
+          "style": "9",
+          "file": {
+            "name": "jgs9.ttf",
+            "size": 27628,
+            "sha256": "8b5605b137a8641fd5c4d531fd691b930834323812d7e94dfdd069ad3fe71240"
+          }
+        },
+        {
+          "style": "Font",
+          "file": {
+            "name": "jgs_Font.ttf",
+            "size": 41192,
+            "sha256": "ad6fa3de697245dc2360fd843817fe17fe4c4629520b14dc55b4f8e56f8fb236"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4399,
+        "sha256": "d1be9eb1db108b15c420da53ec59c9e6df788692985dbedd2bc80a599f03ffa8"
+      }
     }
   ]
 }
