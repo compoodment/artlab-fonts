@@ -1,0 +1,384 @@
+{
+ "families": [
+  {
+   "id": "music-box",
+   "name": "Music Box",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/music-box",
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/music-box/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-MusicBoxVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/music-box/variable/TMT-MusicBoxVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "mini-mochi",
+   "name": "Mini Mochi",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/mini-mochi",
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/mini-mochi/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-MiniMochiVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/mini-mochi/variable/TMT-MiniMochiVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "work-sans-galapagos",
+   "name": "Work Sans Galápagos",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/work-sans-galapagos",
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/work-sans-galapagos/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-WorkSansGalapagosVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/work-sans-galapagos/regular/variable/TMT-WorkSansGalapagosVF.ttf"
+    },
+    {
+     "style": "Variable Italic",
+     "name": "TMT-WorkSansGalapagosItalicVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/work-sans-galapagos/italic/variable/TMT-WorkSansGalapagosItalicVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "powerpack",
+   "name": "PowerPack",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/powerpack",
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/powerpack/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-PowerPackVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/powerpack/variable/TMT-PowerPackVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "punctum-moderne",
+   "name": "Punctum Moderne",
+   "author": "The Punctum Moderne Project Authors (sundyme)",
+   "kinds": [
+    "serif"
+   ],
+   "source": "https://github.com/sundyme/punctum-moderne/tree/b00efa4a0d591437f9dd0e64a6703d6e24c93f23",
+   "licence": "https://raw.githubusercontent.com/sundyme/punctum-moderne/b00efa4a0d591437f9dd0e64a6703d6e24c93f23/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "PunctumModerne[CNTR,opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/sundyme/punctum-moderne/b00efa4a0d591437f9dd0e64a6703d6e24c93f23/fonts/PunctumModerne[CNTR,opsz,wght].ttf"
+    },
+    {
+     "style": "Variable Italic",
+     "name": "PunctumModerne-Italic[CNTR,opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/sundyme/punctum-moderne/b00efa4a0d591437f9dd0e64a6703d6e24c93f23/fonts/PunctumModerne-Italic[CNTR,opsz,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "tiny-5x3",
+   "name": "TINY 5×3",
+   "author": "Jack Halten Fahnestock (jckfa)",
+   "kinds": [
+    "pixel"
+   ],
+   "source": "https://github.com/jckfa/tinyfonts/tree/259f633d770ea08cbb9620d477fdfa7a7384efc2",
+   "licence": "https://raw.githubusercontent.com/jckfa/tinyfonts/259f633d770ea08cbb9620d477fdfa7a7384efc2/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TINY5x3GX.ttf",
+     "from": "https://raw.githubusercontent.com/jckfa/tinyfonts/259f633d770ea08cbb9620d477fdfa7a7384efc2/fonts/variable/TINY5x3GX.ttf"
+    }
+   ]
+  },
+  {
+   "id": "compyx",
+   "name": "Compyx",
+   "author": "Roel Nieskens",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/RoelN/Compyx/tree/b3846665e6bec9a09b35bae4afee69e485c4f908",
+   "licence": "https://raw.githubusercontent.com/RoelN/Compyx/b3846665e6bec9a09b35bae4afee69e485c4f908/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Compyx-Regular-COLR.ttf",
+     "from": "https://raw.githubusercontent.com/RoelN/Compyx/b3846665e6bec9a09b35bae4afee69e485c4f908/fonts/Compyx-Regular-COLR.ttf"
+    }
+   ],
+   "credit": "A colour font (COLR)."
+  },
+  {
+   "id": "allo",
+   "name": "Allo",
+   "author": "Josh Puckett",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/joshpuckett/allo/tree/966975b4ea954dcdbb8eabd15e4fbfa313433775",
+   "licence": "https://raw.githubusercontent.com/joshpuckett/allo/966975b4ea954dcdbb8eabd15e4fbfa313433775/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "AlloVariable.ttf",
+     "from": "https://raw.githubusercontent.com/joshpuckett/allo/966975b4ea954dcdbb8eabd15e4fbfa313433775/fonts/variable/AlloVariable.ttf"
+    }
+   ]
+  },
+  {
+   "id": "nafile",
+   "name": "Nafile",
+   "author": "The Nafile Project Authors (ertekinno)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/ertekinno/nafile/tree/991a35d44a0e5b8e4ffeb08b8e8f1a8c0905064c",
+   "licence": "https://raw.githubusercontent.com/ertekinno/nafile/991a35d44a0e5b8e4ffeb08b8e8f1a8c0905064c/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Nafile[wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/ertekinno/nafile/991a35d44a0e5b8e4ffeb08b8e8f1a8c0905064c/fonts/variable/Nafile[wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "toffee",
+   "name": "Toffee",
+   "author": "The Toffee Project Authors (lukehmu)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/lukehmu/toffee/tree/ab059a4165c56f839c348fec54748ca10dcbec46",
+   "licence": "https://raw.githubusercontent.com/lukehmu/toffee/ab059a4165c56f839c348fec54748ca10dcbec46/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Toffee[SHDW,slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/lukehmu/toffee/ab059a4165c56f839c348fec54748ca10dcbec46/fonts/Toffee[SHDW,slnt,wght].ttf"
+    }
+   ],
+   "credit": "A colour font."
+  },
+  {
+   "id": "mikhak",
+   "name": "Mikhak",
+   "author": "Amin Abedi",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/aminabedi68/Mikhak/tree/9dea055eb3dfc752879442224460c6e5d6ebe232",
+   "licence": "https://raw.githubusercontent.com/aminabedi68/Mikhak/9dea055eb3dfc752879442224460c6e5d6ebe232/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Mikhak[DSTY,KSHD,wght].ttf",
+     "from": "https://raw.githubusercontent.com/aminabedi68/Mikhak/9dea055eb3dfc752879442224460c6e5d6ebe232/fonts/Variable/Mikhak[DSTY,KSHD,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "satare-kufic",
+   "name": "Satare KUFIC",
+   "author": "The Satare KUFIC Project Authors (PIIIX)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/PIIIX-org/satare-kufic/tree/cd117f6f536173ba0c1bdda091b2d1e8056498bc",
+   "licence": "https://raw.githubusercontent.com/PIIIX-org/satare-kufic/cd117f6f536173ba0c1bdda091b2d1e8056498bc/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "SatareKUFIC[wght].ttf",
+     "from": "https://raw.githubusercontent.com/PIIIX-org/satare-kufic/cd117f6f536173ba0c1bdda091b2d1e8056498bc/dist/SatareKUFIC[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "sorena",
+   "name": "Sorena",
+   "author": "The Sorena Project Authors (MDarvishi5124)",
+   "kinds": [
+    "display",
+    "pixel"
+   ],
+   "source": "https://github.com/MDarvishi5124/Sorena/tree/9584c01c2d384ea1ced74455dede7082620b68c4",
+   "licence": "https://raw.githubusercontent.com/MDarvishi5124/Sorena/9584c01c2d384ea1ced74455dede7082620b68c4/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Sorena-Normal.ttf",
+     "from": "https://raw.githubusercontent.com/MDarvishi5124/Sorena/9584c01c2d384ea1ced74455dede7082620b68c4/Fonts/ttf/Sorena-Normal.ttf"
+    },
+    {
+     "style": "Pixel",
+     "name": "Sorena-Pixel.ttf",
+     "from": "https://raw.githubusercontent.com/MDarvishi5124/Sorena/9584c01c2d384ea1ced74455dede7082620b68c4/Fonts/ttf/Sorena-Pixel.ttf"
+    }
+   ]
+  },
+  {
+   "id": "nemoy",
+   "name": "Nemoy",
+   "author": "Noir Blanc Rouge",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/noirblancrouge/Nemoy/tree/a8e4ba828e6e83b26b22273a7c90870205b3eaa1",
+   "licence": "https://raw.githubusercontent.com/noirblancrouge/Nemoy/a8e4ba828e6e83b26b22273a7c90870205b3eaa1/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Nemoy[wght].ttf",
+     "from": "https://raw.githubusercontent.com/noirblancrouge/Nemoy/a8e4ba828e6e83b26b22273a7c90870205b3eaa1/fonts/variable/Nemoy[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "mikam-kana",
+   "name": "Mìkam Kana",
+   "author": "Eana Hufwe (1A23 Studio)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/blueset/mikam-kana/tree/03c5523229ffd0449e9334ca3eee80b546204a6b",
+   "licence": "https://raw.githubusercontent.com/blueset/mikam-kana/03c5523229ffd0449e9334ca3eee80b546204a6b/LICENSE.md",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "MìkamKana.ttf",
+     "from": "https://raw.githubusercontent.com/blueset/mikam-kana/03c5523229ffd0449e9334ca3eee80b546204a6b/fonts/M%C3%ACkamKana/OpenType-TT/M%C3%ACkamKana.ttf"
+    }
+   ]
+  },
+  {
+   "id": "oare-sans",
+   "name": "Oare Sans",
+   "author": "Eana Hufwe (1A23 Studio)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/blueset/oare-sans/tree/3a7909a58cf588eb97dcf174df4724b62a2599ea",
+   "licence": "https://raw.githubusercontent.com/blueset/oare-sans/3a7909a58cf588eb97dcf174df4724b62a2599ea/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "OareSans[slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/blueset/oare-sans/3a7909a58cf588eb97dcf174df4724b62a2599ea/fonts/variable/OareSans[slnt,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "beowulf-ot",
+   "name": "Beowulf OT",
+   "author": "Peter S. Baker",
+   "kinds": [
+    "serif"
+   ],
+   "source": "https://github.com/psb1558/BeowulfOT-font/tree/d46840789f718e3178eb36a80efc523727d14e44",
+   "licence": "https://raw.githubusercontent.com/psb1558/BeowulfOT-font/d46840789f718e3178eb36a80efc523727d14e44/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BeowulfOT.otf",
+     "from": "https://raw.githubusercontent.com/psb1558/BeowulfOT-font/d46840789f718e3178eb36a80efc523727d14e44/font/BeowulfOT.otf"
+    }
+   ]
+  },
+  {
+   "id": "cal-sans",
+   "name": "Cal Sans",
+   "author": "Cal.com",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/calcom/sans/tree/5f316830c1292e726ed2d619621091bd174ea406",
+   "licence": "https://raw.githubusercontent.com/calcom/sans/5f316830c1292e726ed2d619621091bd174ea406/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "CalSansVF.ttf",
+     "from": "https://raw.githubusercontent.com/calcom/sans/5f316830c1292e726ed2d619621091bd174ea406/fonts/calsans-var-full/CalSansVF.ttf"
+    }
+   ],
+   "credit": "Its flex blending needs avar2 support."
+  },
+  {
+   "id": "junicode",
+   "name": "Junicode",
+   "author": "Peter S. Baker",
+   "kinds": [
+    "serif"
+   ],
+   "source": "https://github.com/psb1558/Junicode-font/releases/tag/v2.226",
+   "licence": {
+    "zip": "https://github.com/psb1558/Junicode-font/releases/download/v2.226/Junicode_2.226.zip",
+    "member": "Junicode/OFL.txt"
+   },
+   "credit": "Its Enlarge axis runs 0–100 in these files.",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "JunicodeVF-Roman.ttf",
+     "from": {
+      "zip": "https://github.com/psb1558/Junicode-font/releases/download/v2.226/Junicode_2.226.zip",
+      "member": "Junicode/VAR/JunicodeVF-Roman.ttf"
+     }
+    },
+    {
+     "style": "Variable Italic",
+     "name": "JunicodeVF-Italic.ttf",
+     "from": {
+      "zip": "https://github.com/psb1558/Junicode-font/releases/download/v2.226/Junicode_2.226.zip",
+      "member": "Junicode/VAR/JunicodeVF-Italic.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nupuram",
+   "name": "Nupuram",
+   "author": "Santhosh Thottingal (SMC)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://smc.org.in/downloads/fonts/nupuram/Nupuram.zip (SHA-256 7e240529c7ba534c3b0a80fdce4bc7c81785856ffb8d06f319d2dea4ae9af06e)",
+   "licence": {
+    "zip": "https://smc.org.in/downloads/fonts/nupuram/Nupuram.zip",
+    "member": "OFL.txt"
+   },
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Nupuram-VF.ttf",
+     "from": {
+      "zip": "https://smc.org.in/downloads/fonts/nupuram/Nupuram.zip",
+      "member": "fonts/Nupuram/ttf-variable/Nupuram-VF.ttf"
+     }
+    }
+   ]
+  }
+ ]
+}

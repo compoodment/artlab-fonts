@@ -4464,6 +4464,543 @@
         "size": 4492,
         "sha256": "ad0bc2ae83f6dbf6f3edde26752324260c2fbaf9cc021748d363a879dd5b749c"
       }
+    },
+    {
+      "id": "music-box",
+      "name": "Music Box",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/music-box",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-MusicBoxVF.ttf",
+            "size": 10388,
+            "sha256": "adbde3adc118955b6bc95dc195bb4a9b0df970579e7e045a47ad8a79eae6b872"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4402,
+        "sha256": "7a324d0f18f4fe1f31a9918318e7c2abc0418d75f5534a2b280b31a244713a62"
+      }
+    },
+    {
+      "id": "mini-mochi",
+      "name": "Mini Mochi",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/mini-mochi",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-MiniMochiVF.ttf",
+            "size": 56992,
+            "sha256": "5ea96200667d52a1919c6f2903495982c6eb0b984e0ede69376874c7c282d9a1"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4403,
+        "sha256": "ada6336dd9c8c9deaaa26b6601b9c87b1d182de8d0a2ffc16aefdeee3217fd40"
+      }
+    },
+    {
+      "id": "work-sans-galapagos",
+      "name": "Work Sans Galápagos",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/work-sans-galapagos",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-WorkSansGalapagosVF.ttf",
+            "size": 279436,
+            "sha256": "40767a702bb604bf23225cc349fef752b1fc147e6982fe4cc999a40002f41aac"
+          }
+        },
+        {
+          "style": "Variable Italic",
+          "file": {
+            "name": "TMT-WorkSansGalapagosItalicVF.ttf",
+            "size": 260412,
+            "sha256": "789be97d694966d1432cf6c60dd852ccc5b1814f6f4c3ef2ce85d92c35576c73"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4413,
+        "sha256": "a489cdcb8da0f227b68392c633493077a3c799dc2f3eb36f277cb1c2cbbbab21"
+      }
+    },
+    {
+      "id": "powerpack",
+      "name": "PowerPack",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/powerpack",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-PowerPackVF.ttf",
+            "size": 56068,
+            "sha256": "b2021031f664c942200388e709a8e8fb7a295069df327714acf9fdac9472710f"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4402,
+        "sha256": "74189dc4b4818258b291d1a0694d62d337825f058024fd0d2fa5843b9ab90c45"
+      }
+    },
+    {
+      "id": "punctum-moderne",
+      "name": "Punctum Moderne",
+      "author": "The Punctum Moderne Project Authors (sundyme)",
+      "source": "https://github.com/sundyme/punctum-moderne/tree/b00efa4a0d591437f9dd0e64a6703d6e24c93f23",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "PunctumModerne[CNTR,opsz,wght].ttf",
+            "size": 2131836,
+            "sha256": "54cc1e87f8b73f09df9cb0a58dd39132b6e072f3ca11b3c8ad2e84a3d5f45844"
+          }
+        },
+        {
+          "style": "Variable Italic",
+          "file": {
+            "name": "PunctumModerne-Italic[CNTR,opsz,wght].ttf",
+            "size": 2516068,
+            "sha256": "130f67492f602544be2bb743867cde97596f9515aa6a216ea667b63102eacb04"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4401,
+        "sha256": "fee69c8c78a186ca125f80a35a71d8cafd2606f6e44a13696370ed80d2162426"
+      }
+    },
+    {
+      "id": "tiny-5x3",
+      "name": "TINY 5×3",
+      "author": "Jack Halten Fahnestock (jckfa)",
+      "source": "https://github.com/jckfa/tinyfonts/tree/259f633d770ea08cbb9620d477fdfa7a7384efc2",
+      "kinds": [
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TINY5x3GX.ttf",
+            "size": 667164,
+            "sha256": "75f5f90dc734fb0f4ea340937249b9f25b72aff37e0baf682d0d9580ee915a57"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4385,
+        "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c"
+      }
+    },
+    {
+      "id": "compyx",
+      "name": "Compyx",
+      "author": "Roel Nieskens",
+      "source": "https://github.com/RoelN/Compyx/tree/b3846665e6bec9a09b35bae4afee69e485c4f908",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Compyx-Regular-COLR.ttf",
+            "size": 140676,
+            "sha256": "7d4ba0f4ecd09a2f94ccc996c7649bc6289ae94da0fe5ffd2456f47e296548bc"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4453,
+        "sha256": "090e602b85086c655cb3e7d60800a0f8b3eb03e2f4c6118d69dc921eebdeee98"
+      }
+    },
+    {
+      "id": "allo",
+      "name": "Allo",
+      "author": "Josh Puckett",
+      "source": "https://github.com/joshpuckett/allo/tree/966975b4ea954dcdbb8eabd15e4fbfa313433775",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "AlloVariable.ttf",
+            "size": 2461008,
+            "sha256": "57288cb3d84ea5646abbe4b0402baa81bfab62f83b41dfd9819e0b8b4746bb0e"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4433,
+        "sha256": "abd0d6f604be7d1471efaa0bf89bca030d4a666437bfb507b85974d127902690"
+      }
+    },
+    {
+      "id": "nafile",
+      "name": "Nafile",
+      "author": "The Nafile Project Authors (ertekinno)",
+      "source": "https://github.com/ertekinno/nafile/tree/991a35d44a0e5b8e4ffeb08b8e8f1a8c0905064c",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Nafile[wdth,wght].ttf",
+            "size": 169996,
+            "sha256": "857a8fc1315b71dd4f5f6e2fd97f0d9c5988bcb153b9f6b25013e52c98b6f151"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4384,
+        "sha256": "0d06476db7647d26a867b0aa079d9d148473d03ab63aa63bd142e39d5c89c659"
+      }
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "author": "The Toffee Project Authors (lukehmu)",
+      "source": "https://github.com/lukehmu/toffee/tree/ab059a4165c56f839c348fec54748ca10dcbec46",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Toffee[SHDW,slnt,wght].ttf",
+            "size": 1808768,
+            "sha256": "4384386b85e68c74e8c3ae3826bc309215094191722398cb9d3a66f685c142e4"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4383,
+        "sha256": "d437f03fd2e70d0bc60971b91a7f4602b50e50775e0ba9931b8fdd0bfb4aee95"
+      }
+    },
+    {
+      "id": "mikhak",
+      "name": "Mikhak",
+      "author": "Amin Abedi",
+      "source": "https://github.com/aminabedi68/Mikhak/tree/9dea055eb3dfc752879442224460c6e5d6ebe232",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Mikhak[DSTY,KSHD,wght].ttf",
+            "size": 197852,
+            "sha256": "9a089b44b53b54cc005e318505db179d0ff591e7114fa4b875c673e73d6e88bc"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4386,
+        "sha256": "071f566f77f4d56b39c15c9f685bc8806b04a1a9543ad6c5f3806497996d046f"
+      }
+    },
+    {
+      "id": "satare-kufic",
+      "name": "Satare KUFIC",
+      "author": "The Satare KUFIC Project Authors (PIIIX)",
+      "source": "https://github.com/PIIIX-org/satare-kufic/tree/cd117f6f536173ba0c1bdda091b2d1e8056498bc",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "SatareKUFIC[wght].ttf",
+            "size": 141324,
+            "sha256": "1e0670ee77a5673bcf00f379aa0ce88acda107209f78ddb6a44f131f8c19e2fa"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4396,
+        "sha256": "38607c2f11ab0a0533bf42d14be5af4b62823e21a66d5b3ce38458d717b19e6d"
+      }
+    },
+    {
+      "id": "sorena",
+      "name": "Sorena",
+      "author": "The Sorena Project Authors (MDarvishi5124)",
+      "source": "https://github.com/MDarvishi5124/Sorena/tree/9584c01c2d384ea1ced74455dede7082620b68c4",
+      "kinds": [
+        "display",
+        "pixel"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Sorena-Normal.ttf",
+            "size": 65612,
+            "sha256": "9073303c2f8dcadbc17c5f0f08510c15e424d922113ef366a46c36eeeeeb84e6"
+          }
+        },
+        {
+          "style": "Pixel",
+          "file": {
+            "name": "Sorena-Pixel.ttf",
+            "size": 64560,
+            "sha256": "7efcdf389eab16effa6e03b2d966b544d9b6085b2d88774718fc6884d207b5fc"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4388,
+        "sha256": "3cd6a83261c9da21e546dcc61921d89391cd5006255d06b8bac0a2939ae2fa46"
+      }
+    },
+    {
+      "id": "nemoy",
+      "name": "Nemoy",
+      "author": "Noir Blanc Rouge",
+      "source": "https://github.com/noirblancrouge/Nemoy/tree/a8e4ba828e6e83b26b22273a7c90870205b3eaa1",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Nemoy[wght].ttf",
+            "size": 172984,
+            "sha256": "304c39dd4995cafe0afdc24fa6992e80a59390306194643b82d6fa9dac0d0b4f"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4387,
+        "sha256": "a6b5e1104af45bfc89999dd15e96fb4893728525df69e7a7598e19b730c891e7"
+      }
+    },
+    {
+      "id": "mikam-kana",
+      "name": "Mìkam Kana",
+      "author": "Eana Hufwe (1A23 Studio)",
+      "source": "https://github.com/blueset/mikam-kana/tree/03c5523229ffd0449e9334ca3eee80b546204a6b",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "MìkamKana.ttf",
+            "size": 64596,
+            "sha256": "ec98faa4b048fbb81f35e623d8301467aa8420a6e196501692642fe5a1bdbc85"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4564,
+        "sha256": "7d73ed810989b7b4abaf2554165d2a1428088634d9cb2ebf13e5ebb036b456c0"
+      }
+    },
+    {
+      "id": "oare-sans",
+      "name": "Oare Sans",
+      "author": "Eana Hufwe (1A23 Studio)",
+      "source": "https://github.com/blueset/oare-sans/tree/3a7909a58cf588eb97dcf174df4724b62a2599ea",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "OareSans[slnt,wght].ttf",
+            "size": 143244,
+            "sha256": "2b76cef44bc057f15d50d0a6e8c42b4979b97e435ee7092a4195d7488798bae5"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4388,
+        "sha256": "db8746561202d16b3e39ce9383d59a2cb3d784bab2622c0be5276060b09c6e21"
+      }
+    },
+    {
+      "id": "beowulf-ot",
+      "name": "Beowulf OT",
+      "author": "Peter S. Baker",
+      "source": "https://github.com/psb1558/BeowulfOT-font/tree/d46840789f718e3178eb36a80efc523727d14e44",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BeowulfOT.otf",
+            "size": 41068,
+            "sha256": "945cef9c2a511b2a5c68afc2d5ec3caf768a6ddf8d3dcbd6ec3fb93aacf23ed9"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4356,
+        "sha256": "a485b160d5cdd410a9390f39abcb9ef5842072b1a9b376f8e3cda79a8182f86e"
+      }
+    },
+    {
+      "id": "cal-sans",
+      "name": "Cal Sans",
+      "author": "Cal.com",
+      "source": "https://github.com/calcom/sans/tree/5f316830c1292e726ed2d619621091bd174ea406",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "CalSansVF.ttf",
+            "size": 1149916,
+            "sha256": "77675a170fdb742f4322612d24b358119f7994122289e1909470b5297bf5f12c"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4381,
+        "sha256": "c6bd569e2bb98d55fcdaeb53918c023741772ea882d470844195f858a41c5551"
+      }
+    },
+    {
+      "id": "junicode",
+      "name": "Junicode",
+      "author": "Peter S. Baker",
+      "source": "https://github.com/psb1558/Junicode-font/releases/tag/v2.226",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "JunicodeVF-Roman.ttf",
+            "size": 2987428,
+            "sha256": "f95e34a6b4fe2180c2366563bf39d2ed68abc4722aaa60cbc3fa9ef8aae58600"
+          }
+        },
+        {
+          "style": "Variable Italic",
+          "file": {
+            "name": "JunicodeVF-Italic.ttf",
+            "size": 2985504,
+            "sha256": "31868b3dabfc8bdfac29d7f68d002686543110c0b83595dbd70415ab5c41f765"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4356,
+        "sha256": "6078ed582d53a416f761fd2fdeb384320b69191bf316234c21aabe71e2416822"
+      }
+    },
+    {
+      "id": "nupuram",
+      "name": "Nupuram",
+      "author": "Santhosh Thottingal (SMC)",
+      "source": "https://smc.org.in/downloads/fonts/nupuram/Nupuram.zip (SHA-256 7e240529c7ba534c3b0a80fdce4bc7c81785856ffb8d06f319d2dea4ae9af06e)",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Nupuram-VF.ttf",
+            "size": 1068928,
+            "sha256": "86dca64ee5dd1aa42ceb47bff99c0f15ece5c0e44c0fc7577e428217f447b1da"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4386,
+        "sha256": "82c63d52a7d840ec57b76890fe3bdd85171eae405f8cd3d7301ff761ae85f8e2"
+      }
+    },
+    {
+      "id": "sans-bullshit-sans",
+      "name": "Sans Bullshit Sans",
+      "author": "Roel Nieskens",
+      "source": "https://github.com/RoelN/SansBullshitSans/tree/fe0c4ae10d9aff271489d04fc43a1dc1a3af72ed",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "SansBullshitSans.ttf",
+            "size": 53480,
+            "sha256": "9cfb7f9bf4f1ccf84f3ab93a09b1965e4de162fbb627797e1680eddad4759f66"
+          }
+        }
+      ],
+      "licence": {
+        "name": "LICENSE.txt",
+        "size": 11325,
+        "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+      }
     }
   ]
 }
