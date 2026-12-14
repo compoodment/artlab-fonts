@@ -1,0 +1,201 @@
+{
+ "families": [
+  {
+   "id": "avara-burst",
+   "name": "Avara Burst",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/avara-burst",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/avara-burst/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-AvaraBurstVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/avara-burst/variable/TMT-AvaraBurstVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "aujournuit",
+   "name": "Aujournuit",
+   "author": "Collletttivo",
+   "source": "https://github.com/collletttivo/aujournuit/tree/8b8aed12b67454ea6ae37009ad719bf33617b80d",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Aujournuit-VariableVF.ttf",
+     "from": "https://raw.githubusercontent.com/collletttivo/aujournuit/8b8aed12b67454ea6ae37009ad719bf33617b80d/fonts/Aujournuit-VariableVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "art-gothic-1886",
+   "name": "Art Gothic 1886",
+   "author": "Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/art-gothic-1886",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/art-gothic-1886/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ArtGothic1886-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/art-gothic-1886/fonts/ArtGothic1886-Regular.ttf"
+    }
+   ],
+   "credit": "Also offered under the MIT License at its source."
+  },
+  {
+   "id": "kumar-one",
+   "name": "Kumar One",
+   "author": "Indian Type Foundry",
+   "source": "https://github.com/itfoundry/kumar/tree/3192a79a79202eb715d83fd044e9234a6d0dde66",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/itfoundry/kumar/3192a79a79202eb715d83fd044e9234a6d0dde66/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "KumarOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/itfoundry/kumar/3192a79a79202eb715d83fd044e9234a6d0dde66/products/KumarOne-Regular.ttf"
+    },
+    {
+     "style": "Outline",
+     "name": "KumarOneOutline-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/itfoundry/kumar/3192a79a79202eb715d83fd044e9234a6d0dde66/products/KumarOneOutline-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "miltonian",
+   "name": "Miltonian",
+   "author": "Impallari Type",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltonian",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltonian/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Miltonian-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltonian/Miltonian-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "miltonian-tattoo",
+   "name": "Miltonian Tattoo",
+   "author": "Impallari Type",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltoniantattoo",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltoniantattoo/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "MiltonianTattoo-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltoniantattoo/MiltonianTattoo-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "medeo-serif",
+   "name": "Medeo Serif",
+   "author": "The Medeo Project Authors (DNFDEVS)",
+   "source": "https://github.com/DNFDEVS/medeo-font/tree/99100fec4a63928150584de918ba2953c2cff4e8",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/DNFDEVS/medeo-font/99100fec4a63928150584de918ba2953c2cff4e8/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "MedeoSerif-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/DNFDEVS/medeo-font/99100fec4a63928150584de918ba2953c2cff4e8/fonts/MedeoSerif/ttf/MedeoSerif-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "vt323",
+   "name": "VT323",
+   "author": "Peter Hull",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/vt323",
+   "kinds": [
+    "pixel",
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/vt323/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "VT323-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/vt323/VT323-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "padyakke-expanded-one",
+   "name": "Padyakke Expanded One",
+   "author": "James Puckett",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/padyakkeexpandedone",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/padyakkeexpandedone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "PadyakkeExpandedOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/padyakkeexpandedone/PadyakkeExpandedOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "biorhyme-expanded",
+   "name": "BioRhyme Expanded",
+   "author": "Aoife Mooney",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/OFL.txt",
+   "faces": [
+    {
+     "style": "ExtraLight",
+     "name": "BioRhymeExpanded-ExtraLight.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/BioRhymeExpanded-ExtraLight.ttf"
+    },
+    {
+     "style": "Light",
+     "name": "BioRhymeExpanded-Light.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/BioRhymeExpanded-Light.ttf"
+    },
+    {
+     "style": "Regular",
+     "name": "BioRhymeExpanded-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/BioRhymeExpanded-Regular.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "BioRhymeExpanded-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/BioRhymeExpanded-Bold.ttf"
+    },
+    {
+     "style": "ExtraBold",
+     "name": "BioRhymeExpanded-ExtraBold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded/BioRhymeExpanded-ExtraBold.ttf"
+    }
+   ]
+  }
+ ]
+}

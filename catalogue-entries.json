@@ -5305,6 +5305,319 @@
         "size": 4399,
         "sha256": "d1be9eb1db108b15c420da53ec59c9e6df788692985dbedd2bc80a599f03ffa8"
       }
+    },
+    {
+      "id": "avara-burst",
+      "name": "Avara Burst",
+      "author": "Gabriel Drozdov (Too Much Type)",
+      "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/avara-burst",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "TMT-AvaraBurstVF.ttf",
+            "size": 38092,
+            "sha256": "dc65f3e91798aaba55ad6a771ab73eb34e71a1a8f701557c1faddd801b898766"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4404,
+        "sha256": "2f4e8646b4a0d28cb6064d84379ea0751a74d44a8a94a173f35ed63ff0fc8652"
+      }
+    },
+    {
+      "id": "aujournuit",
+      "name": "Aujournuit",
+      "author": "Collletttivo",
+      "source": "https://github.com/collletttivo/aujournuit/tree/8b8aed12b67454ea6ae37009ad719bf33617b80d",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Aujournuit-VariableVF.ttf",
+            "size": 118836,
+            "sha256": "1aeb12281cec5631988b45d748b16bc6829bf116bfe8991e579291e4ec77811e"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4392,
+        "sha256": "c6b0b6376b9aa4290f1d4841f3fb12fae229710b3834fc9a77207d3f5ed9381a"
+      }
+    },
+    {
+      "id": "art-gothic-1886",
+      "name": "Art Gothic 1886",
+      "author": "Harold Lehmann (Font Revival)",
+      "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/art-gothic-1886",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "ArtGothic1886-Regular.ttf",
+            "size": 38396,
+            "sha256": "90ee936b53bcdc952d8821218bd04d7c57c793cb80b2881e8ecc41b7c34de247"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4337,
+        "sha256": "66d4e4f127097de3a1852725acc0ce1505499acb93495e378754037094b58c7e"
+      }
+    },
+    {
+      "id": "kumar-one",
+      "name": "Kumar One",
+      "author": "Indian Type Foundry",
+      "source": "https://github.com/itfoundry/kumar/tree/3192a79a79202eb715d83fd044e9234a6d0dde66",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "KumarOne-Regular.ttf",
+            "size": 92076,
+            "sha256": "2f0026416044ced58d8a1be796d57394a059f8ab84c3d1a33b0817919f2d80ea"
+          }
+        },
+        {
+          "style": "Outline",
+          "file": {
+            "name": "KumarOneOutline-Regular.ttf",
+            "size": 125148,
+            "sha256": "b62ee667694bfc05e3844f08978fd7962a065394565d093bbb77ee26ada5522c"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4371,
+        "sha256": "4b255eb44f613a8e426e195f0d0b7e10fcba1af7eb6047d9a7f4f3c449940e19"
+      }
+    },
+    {
+      "id": "miltonian",
+      "name": "Miltonian",
+      "author": "Impallari Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltonian",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Miltonian-Regular.ttf",
+            "size": 126804,
+            "sha256": "bd4ada3764e6774964efe097463533b2759755e390f68e3d16974264f8dd2d98"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4411,
+        "sha256": "aa5d677391db4e54ad324b6888792e533c5d800de7ab713302a2fc8bff2f4f6e"
+      }
+    },
+    {
+      "id": "miltonian-tattoo",
+      "name": "Miltonian Tattoo",
+      "author": "Impallari Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/miltoniantattoo",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "MiltonianTattoo-Regular.ttf",
+            "size": 107880,
+            "sha256": "b4e9f4c263fc1e7beb14b09572ecb21ba893ce8d5e5cec1e5727c79d5c8583dc"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4411,
+        "sha256": "aa5d677391db4e54ad324b6888792e533c5d800de7ab713302a2fc8bff2f4f6e"
+      }
+    },
+    {
+      "id": "medeo-serif",
+      "name": "Medeo Serif",
+      "author": "The Medeo Project Authors (DNFDEVS)",
+      "source": "https://github.com/DNFDEVS/medeo-font/tree/99100fec4a63928150584de918ba2953c2cff4e8",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "MedeoSerif-Regular.ttf",
+            "size": 247340,
+            "sha256": "cc239fe53288d86beb7446571b7ef545b2f5db8f9a36cd088a958786b724c596"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4722,
+        "sha256": "b2d6011c8cea0ff4c53767ece9ca6c39bc6f562d17bdb4d60099932dd809ddfe"
+      }
+    },
+    {
+      "id": "vt323",
+      "name": "VT323",
+      "author": "Peter Hull",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/vt323",
+      "kinds": [
+        "pixel",
+        "mono"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "VT323-Regular.ttf",
+            "size": 153116,
+            "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4367,
+        "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298"
+      }
+    },
+    {
+      "id": "padyakke-expanded-one",
+      "name": "Padyakke Expanded One",
+      "author": "James Puckett",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/padyakkeexpandedone",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "PadyakkeExpandedOne-Regular.ttf",
+            "size": 390600,
+            "sha256": "fcdc6cb3fc277895c98fc120acaf12d421c911bba768eba2891049b5df225032"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4395,
+        "sha256": "34553405dce90b2a0e6c5a544e3a17a40105473456c1dd028dcce1dc511a099e"
+      }
+    },
+    {
+      "id": "biorhyme-expanded",
+      "name": "BioRhyme Expanded",
+      "author": "Aoife Mooney",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/biorhymeexpanded",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "ExtraLight",
+          "file": {
+            "name": "BioRhymeExpanded-ExtraLight.ttf",
+            "size": 92336,
+            "sha256": "16ba12fa8b94712383e5a4eac51d11addba2a8ce44a0c239ee13583cd7c32fc1"
+          }
+        },
+        {
+          "style": "Light",
+          "file": {
+            "name": "BioRhymeExpanded-Light.ttf",
+            "size": 96840,
+            "sha256": "396a934bcfcd29009432f281c5be6ee2d1ed9552ca45eae509af3f9076d511cb"
+          }
+        },
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BioRhymeExpanded-Regular.ttf",
+            "size": 100672,
+            "sha256": "e75a7c996c8884d3d26c0823e7cfbf3cf404d27a36ddff715f6dfd95389affa7"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "BioRhymeExpanded-Bold.ttf",
+            "size": 101904,
+            "sha256": "b90136544a46250d2c366d8fdb3268419f0433ba6a6c96998baafe0d17319a77"
+          }
+        },
+        {
+          "style": "ExtraBold",
+          "file": {
+            "name": "BioRhymeExpanded-ExtraBold.ttf",
+            "size": 102320,
+            "sha256": "3b916880fa74c804153051745376988e856029c86bed1f7facd532cebeee000d"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4468,
+        "sha256": "0b7eae990329ac175a2e1c329060b3a4d6876e4e0cd7e5235511578352f7b191"
+      }
+    },
+    {
+      "id": "quarantype",
+      "name": "Quarantype",
+      "author": "fonderie.download",
+      "source": "https://fonderie.download/downloads/FD_Quarantype.zip (SHA-256 b3e7093b3e97bd5211d84e4dd1b3dbc8f236f7efe498181762e5a3015b650cc0)",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Quarantype-Regular.otf",
+            "size": 390808,
+            "sha256": "bf8ba8302b9e5f376b2ad479455b63567d8402f12d1a734c3e714413565cb519"
+          }
+        },
+        {
+          "style": "Oblique",
+          "file": {
+            "name": "Quarantype-Oblique.otf",
+            "size": 412160,
+            "sha256": "cf1f1b6ce12fca9d20c74072840286cbcbdcd9450c2fdcef583ecf55fc207f3a"
+          }
+        }
+      ],
+      "licence": {
+        "name": "WTFPL.txt",
+        "size": 687,
+        "sha256": "635eeb34c844f813968a149db67db62759fbd36997a7ad9dd25c715a4687a99e"
+      }
     }
   ]
 }
