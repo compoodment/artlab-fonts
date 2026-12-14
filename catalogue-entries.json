@@ -4997,7 +4997,7 @@
         }
       ],
       "licence": {
-        "name": "LICENSE.txt",
+        "name": "Apache-License-2.0.txt",
         "size": 11325,
         "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
       }

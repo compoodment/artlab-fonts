@@ -7,7 +7,7 @@ Artlab’s catalogue pins each family to a commit and records the size and SHA-2
 Artlab verifies those before using the font. Projects keep the font files and licence they use so they can open offline.
 
 Most families use the SIL Open Font License 1.1 (`OFL.txt`). Fungal uses the Bitstream Vera licence
-(`Bitstream-Vera.txt`). TeX Gyre Heros uses the GUST Font License (`GUST-Font-License.txt`). Sans Bullshit Sans uses the Apache License 2.0 (`LICENSE.txt`). Its folder also
+(`Bitstream-Vera.txt`). TeX Gyre Heros uses the GUST Font License (`GUST-Font-License.txt`). Sans Bullshit Sans uses the Apache License 2.0 (`Apache-License-2.0.txt`). Its folder also
 contains the complete original GUST distribution archive. See each family’s licence for redistribution terms.
 
 To add a family, copy the original font files, the applicable licence, and credits into its own folder.
