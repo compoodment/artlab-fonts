@@ -1,0 +1,379 @@
+{
+ "families": [
+  {
+   "id": "readex-pro",
+   "name": "Readex Pro",
+   "author": "Thomas Jockin, Nadine Chahine, Bonnie Shaver-Troup, Santiago Orozco, Héctor Gómez",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/readexpro",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/readexpro/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "ReadexPro[HEXP,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/readexpro/ReadexPro[HEXP,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "faster-one",
+   "name": "Faster One",
+   "author": "Eduardo Tunni",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/fasterone",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/fasterone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "FasterOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/fasterone/FasterOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "inknut-antiqua",
+   "name": "Inknut Antiqua",
+   "author": "Claus Eggers Sørensen",
+   "kinds": [
+    "serif"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/OFL.txt",
+   "faces": [
+    {
+     "style": "Black",
+     "name": "InknutAntiqua-Black.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-Black.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "InknutAntiqua-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-Bold.ttf"
+    },
+    {
+     "style": "ExtraBold",
+     "name": "InknutAntiqua-ExtraBold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-ExtraBold.ttf"
+    },
+    {
+     "style": "Light",
+     "name": "InknutAntiqua-Light.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-Light.ttf"
+    },
+    {
+     "style": "Medium",
+     "name": "InknutAntiqua-Medium.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-Medium.ttf"
+    },
+    {
+     "style": "Regular",
+     "name": "InknutAntiqua-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-Regular.ttf"
+    },
+    {
+     "style": "SemiBold",
+     "name": "InknutAntiqua-SemiBold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua/InknutAntiqua-SemiBold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "chilanka",
+   "name": "Chilanka",
+   "author": "SMC, Santhosh Thottingal",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/chilanka",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/chilanka/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Chilanka-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/chilanka/Chilanka-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "playpen-sans",
+   "name": "Playpen Sans",
+   "author": "TypeTogether, Laura Meseguer, Veronika Burian, José Scaglione, Kostas Bartsokas, Vera Evstafieva, Tom Grace, Yorlmar Campos",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/playpensans",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/playpensans/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "PlaypenSans[wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/playpensans/PlaypenSans[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "oi",
+   "name": "Oi",
+   "author": "Kostas Bartsokas",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/oi",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/oi/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Oi-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/oi/Oi-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "betania-patmos",
+   "name": "Betania Patmos",
+   "author": "Carolina Giovagnoli",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmos",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmos/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BetaniaPatmos-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmos/BetaniaPatmos-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "betania-patmos-in-gdl",
+   "name": "Betania Patmos In GDL",
+   "author": "Carolina Giovagnoli",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmosingdl",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmosingdl/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BetaniaPatmosInGDL-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmosingdl/BetaniaPatmosInGDL-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "piazzolla",
+   "name": "Piazzolla",
+   "author": "Juan Pablo del Peral, HT Fonts",
+   "kinds": [
+    "serif"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/piazzolla",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/piazzolla/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable Italic",
+     "name": "Piazzolla-Italic[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/piazzolla/Piazzolla-Italic[opsz,wght].ttf"
+    },
+    {
+     "style": "Variable",
+     "name": "Piazzolla[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/piazzolla/Piazzolla[opsz,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "rock-3d",
+   "name": "Rock 3D",
+   "author": "Shibuya Font",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/rock3d",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/rock3d/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Rock3D-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/rock3d/Rock3D-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "palette-mosaic",
+   "name": "Palette Mosaic",
+   "author": "Shibuya Font",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/palettemosaic",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/palettemosaic/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "PaletteMosaic-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/palettemosaic/PaletteMosaic-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "konkhmer-sleokchher",
+   "name": "Konkhmer Sleokchher",
+   "author": "Suon May Sophanith",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/konkhmersleokchher",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/konkhmersleokchher/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "KonkhmerSleokchher-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/konkhmersleokchher/KonkhmerSleokchher-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "splash",
+   "name": "Splash",
+   "author": "Robert Leuschke",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/splash",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/splash/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Splash-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/splash/Splash-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "water-brush",
+   "name": "Water Brush",
+   "author": "Robert Leuschke",
+   "kinds": [
+    "script"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/waterbrush",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/waterbrush/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "WaterBrush-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/waterbrush/WaterBrush-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "geologica",
+   "name": "Geologica",
+   "author": "Monokrom, Sindre Bremnes, Frode Helland",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/geologica",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/geologica/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Geologica[CRSV,SHRP,slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/geologica/Geologica[CRSV,SHRP,slnt,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "rakkas",
+   "name": "Rakkas",
+   "author": "Zeynep Akay",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/rakkas",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/rakkas/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Rakkas-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/rakkas/Rakkas-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "big-shoulders-inline",
+   "name": "Big Shoulders Inline",
+   "author": "Patric King",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersinline",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersinline/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "BigShouldersInline[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersinline/BigShouldersInline[opsz,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "big-shoulders-stencil",
+   "name": "Big Shoulders Stencil",
+   "author": "Patric King",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersstencil",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersstencil/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "BigShouldersStencil[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersstencil/BigShouldersStencil[opsz,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "plaster",
+   "name": "Plaster",
+   "author": "Sorkin Type",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/plaster",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/plaster/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Plaster-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/plaster/Plaster-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "dynapuff",
+   "name": "DynaPuff",
+   "author": "Toshi Omagari, Jennifer Daniel",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/dynapuff",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/dynapuff/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "DynaPuff[wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/dynapuff/DynaPuff[wdth,wght].ttf"
+    }
+   ]
+  }
+ ]
+}

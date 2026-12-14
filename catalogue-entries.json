@@ -3928,6 +3928,542 @@
         "size": 4385,
         "sha256": "ee63cdef0af5eb1899d67b5662534cfbce5712536e9bddd9ae6b2619da2b332c"
       }
+    },
+    {
+      "id": "readex-pro",
+      "name": "Readex Pro",
+      "author": "Thomas Jockin, Nadine Chahine, Bonnie Shaver-Troup, Santiago Orozco, Héctor Gómez",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/readexpro",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "ReadexPro[HEXP,wght].ttf",
+            "size": 278544,
+            "sha256": "268bba7e1e8f3b14d798b3fb0e40ebaa3fc39308c9ac0020e2faf6df181cc30e"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4444,
+        "sha256": "b41267a3903a45955f77b44596e080480c577fb7221df59672d0bc8cd8cd4b6f"
+      }
+    },
+    {
+      "id": "faster-one",
+      "name": "Faster One",
+      "author": "Eduardo Tunni",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/fasterone",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "FasterOne-Regular.ttf",
+            "size": 94044,
+            "sha256": "382877a3a497c42bfeadfbb6e1b939d5b0f3f5cfd6c1a566c0c0d3d1f9b4bcb5"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4508,
+        "sha256": "4da248dc81a7ea4cf5b23f9cf7a0f8cad900875b3f52a928befb5c51e82e9438"
+      }
+    },
+    {
+      "id": "inknut-antiqua",
+      "name": "Inknut Antiqua",
+      "author": "Claus Eggers Sørensen",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/inknutantiqua",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Black",
+          "file": {
+            "name": "InknutAntiqua-Black.ttf",
+            "size": 391960,
+            "sha256": "279de2d9b3f21796a2a367cc55d8654eee9534a4f329d5d442294d82a333c361"
+          }
+        },
+        {
+          "style": "Bold",
+          "file": {
+            "name": "InknutAntiqua-Bold.ttf",
+            "size": 398368,
+            "sha256": "222a233da522553541938fa7780d3bcc008af009679797658885f0052ffb76ef"
+          }
+        },
+        {
+          "style": "ExtraBold",
+          "file": {
+            "name": "InknutAntiqua-ExtraBold.ttf",
+            "size": 401976,
+            "sha256": "89f62cfa8e72f8ec9acc5a0aae088ab4b04fed9c3dbaaad0d2fdb6563a41cba4"
+          }
+        },
+        {
+          "style": "Light",
+          "file": {
+            "name": "InknutAntiqua-Light.ttf",
+            "size": 401308,
+            "sha256": "6961c4e6b3dfffd2408417d5b58994882806ae959e005309a0096869babd80dc"
+          }
+        },
+        {
+          "style": "Medium",
+          "file": {
+            "name": "InknutAntiqua-Medium.ttf",
+            "size": 399432,
+            "sha256": "2ec563cf7dfc16e944ff6fb3411dd7fc49de13515d3993587243f02e76e4bf98"
+          }
+        },
+        {
+          "style": "Regular",
+          "file": {
+            "name": "InknutAntiqua-Regular.ttf",
+            "size": 393736,
+            "sha256": "d46c7420b1e5fedc2086c8ce89275a6ed13c6778829c0617f56df8c3bddd686f"
+          }
+        },
+        {
+          "style": "SemiBold",
+          "file": {
+            "name": "InknutAntiqua-SemiBold.ttf",
+            "size": 397764,
+            "sha256": "f4d31ad01f24ae26b30c8610f5b3e1ab9383876f1ef98cc0a4118024928456f4"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4492,
+        "sha256": "3c6545e1923c7dbbe2103b93023e21514d005012ef6543f90ecf51ee45667a73"
+      }
+    },
+    {
+      "id": "chilanka",
+      "name": "Chilanka",
+      "author": "SMC, Santhosh Thottingal",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/chilanka",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Chilanka-Regular.ttf",
+            "size": 352832,
+            "sha256": "c6ce47d1a8d387310469c8e355351ff2bd4106030c2a45f1cef0c93215075ed7"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4389,
+        "sha256": "f7516c3dde20383922ee27750d432cc2b95b4ba275204d374b7305ef95ed2d14"
+      }
+    },
+    {
+      "id": "playpen-sans",
+      "name": "Playpen Sans",
+      "author": "TypeTogether, Laura Meseguer, Veronika Burian, José Scaglione, Kostas Bartsokas, Vera Evstafieva, Tom Grace, Yorlmar Campos",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/playpensans",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "PlaypenSans[wght].ttf",
+            "size": 1567080,
+            "sha256": "e083f9da8be210e08ea982ab510894641aab37590e70620d6db73f8de881ec4a"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4399,
+        "sha256": "59440310cc2c539b53c835306f74ac8c01f1ece58bf4c65e556fca275b80a730"
+      }
+    },
+    {
+      "id": "oi",
+      "name": "Oi",
+      "author": "Kostas Bartsokas",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/oi",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Oi-Regular.ttf",
+            "size": 554780,
+            "sha256": "a406eece17ef2416ffefd6f57e4d5272ab2fa226c001ccf6aee7838231175203"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4376,
+        "sha256": "053326baf9314c746e170e100766517d85ad78f5c9311123787e7d82b0ee7341"
+      }
+    },
+    {
+      "id": "betania-patmos",
+      "name": "Betania Patmos",
+      "author": "Carolina Giovagnoli",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmos",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BetaniaPatmos-Regular.ttf",
+            "size": 195312,
+            "sha256": "80865bcce14817490403dfaf6fd06f85753a8f2b36903d108f102979446dc5d2"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4414,
+        "sha256": "7a71c720294f46b9de81bb649691930c7c340066385076fc643d5c4f82d510b4"
+      }
+    },
+    {
+      "id": "betania-patmos-in-gdl",
+      "name": "Betania Patmos In GDL",
+      "author": "Carolina Giovagnoli",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/betaniapatmosingdl",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "BetaniaPatmosInGDL-Regular.ttf",
+            "size": 305300,
+            "sha256": "732fa9eb8b97b927ac605e083285ab280f5679d40638b6b312bfa3c8131f6e6b"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4414,
+        "sha256": "7a71c720294f46b9de81bb649691930c7c340066385076fc643d5c4f82d510b4"
+      }
+    },
+    {
+      "id": "piazzolla",
+      "name": "Piazzolla",
+      "author": "Juan Pablo del Peral, HT Fonts",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/piazzolla",
+      "kinds": [
+        "serif"
+      ],
+      "faces": [
+        {
+          "style": "Variable Italic",
+          "file": {
+            "name": "Piazzolla-Italic[opsz,wght].ttf",
+            "size": 618116,
+            "sha256": "ffeb38d0c9b332f6ef685352bfbae5e65775ccdc2ae142f49ac8ed2d7d215268"
+          }
+        },
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Piazzolla[opsz,wght].ttf",
+            "size": 624956,
+            "sha256": "b6b6451daba93a4b71f88ca8e37a66c3fd2b4e57ec54a407cddf6ae65b62c7b7"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "eb54463ef24368895c812c9117e677a59bd2379f80da85515e19b473f310e4ed"
+      }
+    },
+    {
+      "id": "rock-3d",
+      "name": "Rock 3D",
+      "author": "Shibuya Font",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/rock3d",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Rock3D-Regular.ttf",
+            "size": 444468,
+            "sha256": "c95e67174335f12678fc309e321ad4e4099e9411b5a7a2edfbb5011116123f16"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4414,
+        "sha256": "91595b148d8e476851147257a1234aa4a1dba722424fcdbdfca8965450fb48ad"
+      }
+    },
+    {
+      "id": "palette-mosaic",
+      "name": "Palette Mosaic",
+      "author": "Shibuya Font",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/palettemosaic",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "PaletteMosaic-Regular.ttf",
+            "size": 142520,
+            "sha256": "6029de6a94670695b620b3df665794e3dae213d8b7aed8ac0327b2da5679b004"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4433,
+        "sha256": "3c1a085f9dbd44877f73b0e1e1917ab084eb79828328fba74323c3bcd4171c6a"
+      }
+    },
+    {
+      "id": "konkhmer-sleokchher",
+      "name": "Konkhmer Sleokchher",
+      "author": "Suon May Sophanith",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/konkhmersleokchher",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "KonkhmerSleokchher-Regular.ttf",
+            "size": 1834832,
+            "sha256": "16cf848e5670b1565cff77a1827347a56ee085e0b556f1f6e66de8d3ba0ef0df"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4418,
+        "sha256": "d4577dd4b58d06011490a6715de2e17d6808d65fb68f4f3b95a68e9c7c929469"
+      }
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "author": "Robert Leuschke",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/splash",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Splash-Regular.ttf",
+            "size": 1473200,
+            "sha256": "42c2ddc11917333bcd24a3eb0bc7df5205278226e2f6521459384479f1b6675c"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4391,
+        "sha256": "e2740ec5a5949bf65af5771f0537bf26cc1ec3020782b0e43fd961973a730775"
+      }
+    },
+    {
+      "id": "water-brush",
+      "name": "Water Brush",
+      "author": "Robert Leuschke",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/waterbrush",
+      "kinds": [
+        "script"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "WaterBrush-Regular.ttf",
+            "size": 332028,
+            "sha256": "2cbdccbca5d4be005fe4edd8895b91618a7f96639eaeeb4987ad83e81afc71a7"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4401,
+        "sha256": "eaa2e23b59eb264d9f982126f5d6cb7594b00a6a5e3684d916ecbf0c31004610"
+      }
+    },
+    {
+      "id": "geologica",
+      "name": "Geologica",
+      "author": "Monokrom, Sindre Bremnes, Frode Helland",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/geologica",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "Geologica[CRSV,SHRP,slnt,wght].ttf",
+            "size": 348640,
+            "sha256": "9124d9e88ac6c11d761f35241713a51d68e2c4ebedce0edaca834717a00959ec"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4400,
+        "sha256": "778186245840aea0e60bec6a46e7fb1442e0cd78e41afeadffcd3e8824b379e0"
+      }
+    },
+    {
+      "id": "rakkas",
+      "name": "Rakkas",
+      "author": "Zeynep Akay",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/rakkas",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Rakkas-Regular.ttf",
+            "size": 146824,
+            "sha256": "54278882e4774c14d50c3b555f127d0fe586366d5b787316ebbcbd8108829e60"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4423,
+        "sha256": "5c36e7ec460b285185ea23847aa1f508708d9ce15d5c055279defd022972f836"
+      }
+    },
+    {
+      "id": "big-shoulders-inline",
+      "name": "Big Shoulders Inline",
+      "author": "Patric King",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersinline",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "BigShouldersInline[opsz,wght].ttf",
+            "size": 642132,
+            "sha256": "417c1d07898a6648faa9e3a95d7302aa44ee614e2236a2b336e16922569d1fa3"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f"
+      }
+    },
+    {
+      "id": "big-shoulders-stencil",
+      "name": "Big Shoulders Stencil",
+      "author": "Patric King",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/bigshouldersstencil",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "BigShouldersStencil[opsz,wght].ttf",
+            "size": 329916,
+            "sha256": "758ec880296a8bdaf736a31fc57e90fa16673d8c357efc3c36bdb6582d625f0a"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f"
+      }
+    },
+    {
+      "id": "plaster",
+      "name": "Plaster",
+      "author": "Sorkin Type",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/plaster",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Regular",
+          "file": {
+            "name": "Plaster-Regular.ttf",
+            "size": 32852,
+            "sha256": "f8b2d7d1d56abd4f20ae962b9f0559e9072a0926b5963d9eed040929ca07dc2d"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4397,
+        "sha256": "2400b30a72d2b1555255b81625576dfb552584a19a9c85ad8d43ff77bceab13b"
+      }
+    },
+    {
+      "id": "dynapuff",
+      "name": "DynaPuff",
+      "author": "Toshi Omagari, Jennifer Daniel",
+      "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/dynapuff",
+      "kinds": [
+        "display"
+      ],
+      "faces": [
+        {
+          "style": "Variable",
+          "file": {
+            "name": "DynaPuff[wdth,wght].ttf",
+            "size": 212600,
+            "sha256": "c3752fc6dd8aaa46a88637f061a9a4e6ab44c02c5f0afd65528b91ae8ff6f948"
+          }
+        }
+      ],
+      "licence": {
+        "name": "OFL.txt",
+        "size": 4492,
+        "sha256": "ad0bc2ae83f6dbf6f3edde26752324260c2fbaf9cc021748d363a879dd5b749c"
+      }
     }
   ]
 }
