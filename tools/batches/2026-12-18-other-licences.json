@@ -1,0 +1,59 @@
+{
+ "families": [
+  {
+   "id": "zara",
+   "name": "Zara",
+   "author": "fonderie.download",
+   "source": "https://fonderie.download/downloads/FD_Zara.zip (SHA-256 7fa168d8772b41d793604d0ba4df022377c46f9bb35fe953fe6b3ae1e2c078c1)",
+   "kinds": [
+    "display"
+   ],
+   "licence_file": "WTFPL.txt",
+   "licence_title": "Do What The Fuck You Want To Public License, Version 2",
+   "licence": {
+    "zip": "https://fonderie.download/downloads/FD_Zara.zip",
+    "sha256": "7fa168d8772b41d793604d0ba4df022377c46f9bb35fe953fe6b3ae1e2c078c1",
+    "member": "FD_Zara/LICENSE.txt"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Zara-Regular.otf",
+     "from": {
+      "zip": "https://fonderie.download/downloads/FD_Zara.zip",
+      "sha256": "7fa168d8772b41d793604d0ba4df022377c46f9bb35fe953fe6b3ae1e2c078c1",
+      "member": "FD_Zara/FONTS/OTF/Zara-Regular.otf"
+     }
+    },
+    {
+     "style": "Oblique",
+     "name": "Zara-Oblique.otf",
+     "from": {
+      "zip": "https://fonderie.download/downloads/FD_Zara.zip",
+      "sha256": "7fa168d8772b41d793604d0ba4df022377c46f9bb35fe953fe6b3ae1e2c078c1",
+      "member": "FD_Zara/FONTS/OTF/Zara-Oblique.otf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "boxis",
+   "name": "Boxis",
+   "author": "David Jonathan Ross",
+   "source": "https://github.com/djrrb/Boxis/tree/ac62d3c9eb514bc4fd8294f6148250027fb33ebf",
+   "kinds": [
+    "display"
+   ],
+   "licence_file": "BSD-License.txt",
+   "licence_title": "BSD licence",
+   "licence": "https://raw.githubusercontent.com/djrrb/Boxis/ac62d3c9eb514bc4fd8294f6148250027fb33ebf/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Boxis-VF.ttf",
+     "from": "https://raw.githubusercontent.com/djrrb/Boxis/ac62d3c9eb514bc4fd8294f6148250027fb33ebf/sources/Boxis-VF.ttf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "families": [
+  {
+   "id": "sawdust-tuscan",
+   "name": "Sawdust Tuscan",
+   "author": "Casper",
+   "source": "https://www.casper.tw/free-fonts/sawdust-tuscan/",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Maker's release ZIP, not pinned to a commit; checked by SHA-256.",
+   "licence": {
+    "zip": "https://www.casper.tw/free-fonts/files/sawdust-tuscan/SawdustTuscan-1.000.09bd53b0.zip",
+    "sha256": "b4b63668aadbff33fc7092ec40ec68822112d98205d431a04623ab83ddcb95f9",
+    "member": "SawdustTuscan-1.000/OFL.txt"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "SawdustTuscan-Regular.ttf",
+     "from": {
+      "zip": "https://www.casper.tw/free-fonts/files/sawdust-tuscan/SawdustTuscan-1.000.09bd53b0.zip",
+      "sha256": "b4b63668aadbff33fc7092ec40ec68822112d98205d431a04623ab83ddcb95f9",
+      "member": "SawdustTuscan-1.000/SawdustTuscan-Regular.ttf"
+     }
+    },
+    {
+     "style": "Outline",
+     "name": "SawdustTuscanOutline-Regular.ttf",
+     "from": {
+      "zip": "https://www.casper.tw/free-fonts/files/sawdust-tuscan/SawdustTuscan-1.000.09bd53b0.zip",
+      "sha256": "b4b63668aadbff33fc7092ec40ec68822112d98205d431a04623ab83ddcb95f9",
+      "member": "SawdustTuscan-1.000/SawdustTuscanOutline-Regular.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bulb-parade",
+   "name": "Bulb Parade",
+   "author": "Casper",
+   "source": "https://www.casper.tw/free-fonts/bulb-parade/",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Maker's release ZIP, not pinned to a commit; checked by SHA-256.",
+   "licence": {
+    "zip": "https://www.casper.tw/free-fonts/files/bulb-parade/BulbParade-1.000.e8b4203c.zip",
+    "sha256": "99d4f33df421e50730cbcf467db9794bea67a7619430a5e2ad0a2a577b94278a",
+    "member": "BulbParade-1.000/OFL.txt"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BulbParade-Regular.ttf",
+     "from": {
+      "zip": "https://www.casper.tw/free-fonts/files/bulb-parade/BulbParade-1.000.e8b4203c.zip",
+      "sha256": "99d4f33df421e50730cbcf467db9794bea67a7619430a5e2ad0a2a577b94278a",
+      "member": "BulbParade-1.000/BulbParade-Regular.ttf"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1316 @@
+{
+ "families": [
+  {
+   "id": "borges-square-pixel",
+   "name": "Borges Square Pixel",
+   "author": "Collletttivo",
+   "source": "https://github.com/collletttivo/borges/tree/f0c85182388603998ab55f84f9bc8cd8e8719383",
+   "kinds": [
+    "pixel"
+   ],
+   "licence": "https://raw.githubusercontent.com/collletttivo/borges/f0c85182388603998ab55f84f9bc8cd8e8719383/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Borges-SquarePixelRegular.ttf",
+     "from": "https://raw.githubusercontent.com/collletttivo/borges/f0c85182388603998ab55f84f9bc8cd8e8719383/fonts/Borges-SquarePixelRegular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "zen-tokyo-zoo",
+   "name": "Zen Tokyo Zoo",
+   "author": "Yoshimichi Ohira",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/zentokyozoo",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/zentokyozoo/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ZenTokyoZoo-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/zentokyozoo/ZenTokyoZoo-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "kenia",
+   "name": "Kenia",
+   "author": "Julia Petretta",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/kenia",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kenia/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Kenia-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kenia/Kenia-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "keania-one",
+   "name": "Keania One",
+   "author": "Julia Petretta",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/keaniaone",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/keaniaone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "KeaniaOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/keaniaone/KeaniaOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "reem-kufi-fun",
+   "name": "Reem Kufi Fun",
+   "author": "Khaled Hosny, Santiago Orozco",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufifun",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Colour font (COLRv0); check joined Arabic and colour in the canvas and exports.",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufifun/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "ReemKufiFun[wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufifun/ReemKufiFun[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "reem-kufi-ink",
+   "name": "Reem Kufi Ink",
+   "author": "Khaled Hosny, Santiago Orozco",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufiink",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Colour font (COLRv1 and SVG); check joined Arabic and colour in the canvas and exports.",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufiink/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ReemKufiInk-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reemkufiink/ReemKufiInk-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "londrina-solid",
+   "name": "Londrina Solid",
+   "author": "Marcelo Magalhães",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid/OFL.txt",
+   "faces": [
+    {
+     "style": "Black",
+     "name": "LondrinaSolid-Black.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid/LondrinaSolid-Black.ttf"
+    },
+    {
+     "style": "Light",
+     "name": "LondrinaSolid-Light.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid/LondrinaSolid-Light.ttf"
+    },
+    {
+     "style": "Regular",
+     "name": "LondrinaSolid-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid/LondrinaSolid-Regular.ttf"
+    },
+    {
+     "style": "Thin",
+     "name": "LondrinaSolid-Thin.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasolid/LondrinaSolid-Thin.ttf"
+    }
+   ]
+  },
+  {
+   "id": "londrina-sketch",
+   "name": "Londrina Sketch",
+   "author": "Marcelo Magalhães",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasketch",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasketch/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "LondrinaSketch-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinasketch/LondrinaSketch-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "londrina-outline",
+   "name": "Londrina Outline",
+   "author": "Marcelo Magalhães",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinaoutline",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinaoutline/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "LondrinaOutline-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinaoutline/LondrinaOutline-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "londrina-shadow",
+   "name": "Londrina Shadow",
+   "author": "Marcelo Magalhães",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinashadow",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinashadow/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "LondrinaShadow-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/londrinashadow/LondrinaShadow-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "ribes",
+   "name": "Ribes",
+   "author": "Collletttivo",
+   "source": "https://github.com/collletttivo/ribes/tree/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "name": "Ribes-Light.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Light.otf"
+    },
+    {
+     "style": "Regular",
+     "name": "Ribes-Regular.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Regular.otf"
+    },
+    {
+     "style": "Black",
+     "name": "Ribes-Black.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/ribes/e5f58f6ef719ff69b599a3155c66f4cecaed0a0f/fonts/Ribes-Black.otf"
+    }
+   ]
+  },
+  {
+   "id": "national-park",
+   "name": "National Park",
+   "author": "Andrea Herstowski, Ben Hoepner, Jeremy Shellhorn",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/nationalpark",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/nationalpark/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "NationalPark[wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/nationalpark/NationalPark[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "drafting-mono",
+   "name": "Drafting Mono",
+   "author": "Owen Earl",
+   "source": "https://github.com/indestructible-type/indestructible-type.github.io/tree/87febe90218955a8b5ace118fbe156d55d601ce3/Drafting",
+   "kinds": [
+    "mono"
+   ],
+   "credit": "Font files from the foundry's site repository; the licence is from the Drafting source repository.",
+   "licence": "https://raw.githubusercontent.com/indestructible-type/Drafting/22d99c5c92c0a48ccb5b001b6aabb1b67d44083b/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Drafting[wght].ttf",
+     "from": "https://raw.githubusercontent.com/indestructible-type/indestructible-type.github.io/87febe90218955a8b5ace118fbe156d55d601ce3/Drafting/Drafting[wght].ttf"
+    },
+    {
+     "style": "Variable Italic",
+     "name": "Drafting-Italic[wght].ttf",
+     "from": "https://raw.githubusercontent.com/indestructible-type/indestructible-type.github.io/87febe90218955a8b5ace118fbe156d55d601ce3/Drafting/Drafting-Italic[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "riottosa",
+   "name": "Riottosa",
+   "author": "Marco Goran Romano",
+   "source": "https://github.com/marcogoranromano/riottosa/tree/170f34e8c40bd78b53e541d71b887fd0f2efb45e",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/marcogoranromano/riottosa/170f34e8c40bd78b53e541d71b887fd0f2efb45e/LICENSE",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "RiottosaVF.ttf",
+     "from": "https://raw.githubusercontent.com/marcogoranromano/riottosa/170f34e8c40bd78b53e541d71b887fd0f2efb45e/fonts/variable/RiottosaVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "lacquer",
+   "name": "Lacquer",
+   "author": "Niki Polyocan, Eli Block",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/lacquer",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/lacquer/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Lacquer-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/lacquer/Lacquer-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "modul",
+   "name": "Modul",
+   "author": "Serkan Kösemek",
+   "source": "https://github.com/serkankosemek-maker/modul/tree/f2190892013cbfd8bb61f4042c2d4f5d57e7c817",
+   "kinds": [
+    "pixel"
+   ],
+   "licence": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Modul-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/Modul-Regular.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "Modul-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/Modul-Bold.ttf"
+    },
+    {
+     "style": "Dot Regular",
+     "name": "ModulDot-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/ModulDot-Regular.ttf"
+    },
+    {
+     "style": "Dot Bold",
+     "name": "ModulDot-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/ModulDot-Bold.ttf"
+    },
+    {
+     "style": "Grid Regular",
+     "name": "ModulGrid-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/ModulGrid-Regular.ttf"
+    },
+    {
+     "style": "Grid Bold",
+     "name": "ModulGrid-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/serkankosemek-maker/modul/f2190892013cbfd8bb61f4042c2d4f5d57e7c817/fonts/ttf/ModulGrid-Bold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "monomaniac-one",
+   "name": "Monomaniac One",
+   "author": "Maniackers Design",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/monomaniacone",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/monomaniacone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "MonomaniacOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/monomaniacone/MonomaniacOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "sankofa-display",
+   "name": "Sankofa Display",
+   "author": "Batsirai Madzonga",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/sankofadisplay",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/sankofadisplay/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "SankofaDisplay-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/sankofadisplay/SankofaDisplay-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "ewert",
+   "name": "Ewert",
+   "author": "Johan Kallas, Mihkel Virkus",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/ewert",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/ewert/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Ewert-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/ewert/Ewert-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "honoria",
+   "name": "Honoria",
+   "author": "Luzius Thöny",
+   "source": "https://github.com/lvcivs/honoria-font/tree/290417b531dfeaff9e8f50f41705f7f189041e40",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/lvcivs/honoria-font/290417b531dfeaff9e8f50f41705f7f189041e40/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Honoria-Regular.otf",
+     "from": "https://raw.githubusercontent.com/lvcivs/honoria-font/290417b531dfeaff9e8f50f41705f7f189041e40/Honoria-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "cincinnati-gothic-initials-1883",
+   "name": "Cincinnati Gothic Initials 1883",
+   "author": "George F. Giesecke; revival by Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/cincinnati-gothic-initials-1883",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Also offered under the MIT License at its source.",
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "CincinnatiGothicInitials1883-Regular.otf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/cincinnati-gothic-initials-1883/fonts/CincinnatiGothicInitials1883-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "typefesse",
+   "name": "Typefesse",
+   "author": "Océane Juvin (Velvetyne)",
+   "source": "https://github.com/velvetyne/Typefesse/tree/3a1d99ace34398547315e55dafb7263310148350",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/velvetyne/Typefesse/3a1d99ace34398547315e55dafb7263310148350/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Claire-Obscure",
+     "name": "Typefesse_Claire-Obscure.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/Typefesse/3a1d99ace34398547315e55dafb7263310148350/Fonts/1-otf/Typefesse_Claire-Obscure.otf"
+    },
+    {
+     "style": "Pleine",
+     "name": "Typefesse_Pleine.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/Typefesse/3a1d99ace34398547315e55dafb7263310148350/Fonts/1-otf/Typefesse_Pleine.otf"
+    }
+   ]
+  },
+  {
+   "id": "kumbh-sans",
+   "name": "Kumbh Sans",
+   "author": "Saurabh Sharma",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/kumbhsans",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kumbhsans/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "KumbhSans[YOPQ,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kumbhsans/KumbhSans[YOPQ,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "amstelvar-a2",
+   "name": "Amstelvar A2",
+   "author": "David Berlow",
+   "source": "https://github.com/googlefonts/amstelvar-avar2/tree/46c56e8ef39ca2592e8c138a8d85c626d70480d3",
+   "kinds": [
+    "serif"
+   ],
+   "credit": "Experimental avar2 build, not the stable Amstelvar.",
+   "licence": "https://raw.githubusercontent.com/googlefonts/amstelvar-avar2/46c56e8ef39ca2592e8c138a8d85c626d70480d3/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Amstelvar[...,GRAD,opsz,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/googlefonts/amstelvar-avar2/46c56e8ef39ca2592e8c138a8d85c626d70480d3/Fonts/variable/Amstelvar[...,GRAD,opsz,wdth,wght].ttf"
+    },
+    {
+     "style": "Variable Italic",
+     "name": "Amstelvar-Italic[...,GRAD,opsz,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/googlefonts/amstelvar-avar2/46c56e8ef39ca2592e8c138a8d85c626d70480d3/Fonts/variable/Amstelvar-Italic[...,GRAD,opsz,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "saintjean",
+   "name": "Saintjean",
+   "author": "Velvetyne ampersand workshop collective",
+   "source": "https://github.com/velvetyne/saintjean/tree/a5c7a35d478db8da7ecec2085fb47879383708d5",
+   "kinds": [
+    "display"
+   ],
+   "credit": "A symbol font of ampersands.",
+   "licence": "https://raw.githubusercontent.com/velvetyne/saintjean/a5c7a35d478db8da7ecec2085fb47879383708d5/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Saintjean-Regular.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/saintjean/a5c7a35d478db8da7ecec2085fb47879383708d5/fonts/saintjean_Desktop_OTF/Saintjean-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "kibernetyk-mono",
+   "name": "Kibernetyk Mono",
+   "author": "Pavlo Kilko",
+   "source": "https://github.com/PavloKilko/KibernetykMono/tree/a926e284fc6e5350211a976ffdacbd2e9ba20f14",
+   "kinds": [
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/OFL.txt",
+   "faces": [
+    {
+     "style": "Thin",
+     "name": "KibernetykMono-Thin.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-Thin.ttf"
+    },
+    {
+     "style": "ExtraLight",
+     "name": "KibernetykMono-ExtraLight.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-ExtraLight.ttf"
+    },
+    {
+     "style": "Light",
+     "name": "KibernetykMono-Light.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-Light.ttf"
+    },
+    {
+     "style": "Regular",
+     "name": "KibernetykMono-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-Regular.ttf"
+    },
+    {
+     "style": "Medium",
+     "name": "KibernetykMono-Medium.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-Medium.ttf"
+    },
+    {
+     "style": "SemiBold",
+     "name": "KibernetykMono-SemiBold.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-SemiBold.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "KibernetykMono-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/PavloKilko/KibernetykMono/a926e284fc6e5350211a976ffdacbd2e9ba20f14/fonts/ttf/KibernetykMono-Bold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "reglo-bold",
+   "name": "Reglo Bold",
+   "author": "Sébastien Sanfilippo (Open Source Publishing)",
+   "source": "https://github.com/sebsan/Reglo/tree/3b465388f0b45930e5217edc1fc82c5b6514e80c",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/sebsan/Reglo/3b465388f0b45930e5217edc1fc82c5b6514e80c/OFL.txt",
+   "faces": [
+    {
+     "style": "Bold",
+     "name": "Reglo-Bold.otf",
+     "from": "https://raw.githubusercontent.com/sebsan/Reglo/3b465388f0b45930e5217edc1fc82c5b6514e80c/Reglo-Bold.otf"
+    }
+   ]
+  },
+  {
+   "id": "ambidexter",
+   "name": "Ambidexter",
+   "author": "Egor Belozerov",
+   "source": "https://github.com/egaindahouse/Ambidexter/tree/383290d16423e2f1ba78100529d809d37d562b2a",
+   "kinds": [
+    "display"
+   ],
+   "credit": "The repository's general CC0 label is not the font's licence; the OFL.txt here is.",
+   "licence": "https://raw.githubusercontent.com/egaindahouse/Ambidexter/383290d16423e2f1ba78100529d809d37d562b2a/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Ambidexter_Regular.otf",
+     "from": "https://raw.githubusercontent.com/egaindahouse/Ambidexter/383290d16423e2f1ba78100529d809d37d562b2a/Ambidexter_Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "remington-1888",
+   "name": "Remington 1888",
+   "author": "Barnhart Brothers & Spindler; revival by Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/remington-1888",
+   "kinds": [
+    "mono"
+   ],
+   "credit": "Also offered under the MIT License at its source.",
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Remington1888-Regular.otf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/remington-1888/fonts/Remington1888-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "roboto-delta",
+   "name": "Roboto Delta",
+   "author": "Google Fonts",
+   "source": "https://github.com/googlefonts/roboto-delta/tree/cb57b04fab603698636ec7024d5cce9ecfb671c5/fonts/variable/avar1",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Work in progress; the avar1 build.",
+   "licence": "https://raw.githubusercontent.com/googlefonts/roboto-delta/cb57b04fab603698636ec7024d5cce9ecfb671c5/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/googlefonts/roboto-delta/cb57b04fab603698636ec7024d5cce9ecfb671c5/fonts/variable/avar1/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "asap-symbol",
+   "name": "Asap Symbol",
+   "author": "Tania Quindós, Elena González Miranda, Marcela Romero, Pablo Cosgaya (Omnibus-Type)",
+   "source": "https://github.com/Omnibus-Type/Asap-Symbol/tree/1111826a792ef6ebf1548c195939f9ec691c08dc",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Release candidate.",
+   "licence": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/LICENSE.md",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Asap-Symbol.ttf",
+     "from": "https://raw.githubusercontent.com/Omnibus-Type/Asap-Symbol/1111826a792ef6ebf1548c195939f9ec691c08dc/Fonts/Asap-Symbol.ttf"
+    }
+   ]
+  },
+  {
+   "id": "outward",
+   "name": "Outward",
+   "author": "Raoul Audouin",
+   "source": "https://github.com/raoulaudouin/outward/tree/e541c20e28d6aa9b8d51489c86d0bb71b2a1e431",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/raoulaudouin/outward/e541c20e28d6aa9b8d51489c86d0bb71b2a1e431/license.txt",
+   "faces": [
+    {
+     "style": "Block",
+     "name": "outward-block.ttf",
+     "from": "https://raw.githubusercontent.com/raoulaudouin/outward/e541c20e28d6aa9b8d51489c86d0bb71b2a1e431/fonts/ttf/outward-block.ttf"
+    },
+    {
+     "style": "Round",
+     "name": "outward-round.ttf",
+     "from": "https://raw.githubusercontent.com/raoulaudouin/outward/e541c20e28d6aa9b8d51489c86d0bb71b2a1e431/fonts/ttf/outward-round.ttf"
+    },
+    {
+     "style": "Borders",
+     "name": "outward-borders.ttf",
+     "from": "https://raw.githubusercontent.com/raoulaudouin/outward/e541c20e28d6aa9b8d51489c86d0bb71b2a1e431/fonts/ttf/outward-borders.ttf"
+    }
+   ]
+  },
+  {
+   "id": "monaspace-radon",
+   "name": "Monaspace Radon",
+   "author": "GitHub Next",
+   "source": "https://github.com/githubnext/monaspace/releases/tag/v1.400",
+   "kinds": [
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/githubnext/monaspace/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Monaspace Radon Var.ttf",
+     "from": {
+      "zip": "https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-variable-v1.400.zip",
+      "member": "Variable Fonts/Monaspace Radon/Monaspace Radon Var.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "monaspace-krypton",
+   "name": "Monaspace Krypton",
+   "author": "GitHub Next",
+   "source": "https://github.com/githubnext/monaspace/releases/tag/v1.400",
+   "kinds": [
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/githubnext/monaspace/f31794b6e9e65698a062262e2f826f679dcb7070/LICENSE",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Monaspace Krypton Var.ttf",
+     "from": {
+      "zip": "https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-variable-v1.400.zip",
+      "member": "Variable Fonts/Monaspace Krypton/Monaspace Krypton Var.ttf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cherry-bomb-one",
+   "name": "Cherry Bomb One",
+   "author": "Satsuyako",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/cherrybombone",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/cherrybombone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "CherryBombOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/cherrybombone/CherryBombOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "texturina",
+   "name": "Texturina",
+   "author": "Guillermo Torres, Omnibus-Type",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/texturina",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/texturina/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Texturina[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/texturina/Texturina[opsz,wght].ttf"
+    },
+    {
+     "style": "Variable Italic",
+     "name": "Texturina-Italic[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/texturina/Texturina-Italic[opsz,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "tutu",
+   "name": "TUTU",
+   "author": "La Scuola Open Source (Tuturano workshop collective)",
+   "source": "https://github.com/lascuolaopensource/xyz-tuturano-font-TUTU/tree/69a3ec4a63d7e4e261938ef50ef091aac1d0b2c4/fonts/ttf",
+   "kinds": [
+    "display"
+   ],
+   "credit": "TUTU-PITTOGRAMMI holds pictograms rather than letters; its spacing is still in beta. TUTU's licence is the OFL; a later paragraph of the repository README mentions another font's licence in error.",
+   "licence": "https://raw.githubusercontent.com/lascuolaopensource/xyz-tuturano-font-TUTU/69a3ec4a63d7e4e261938ef50ef091aac1d0b2c4/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "TUTU.ttf",
+     "from": "https://raw.githubusercontent.com/lascuolaopensource/xyz-tuturano-font-TUTU/69a3ec4a63d7e4e261938ef50ef091aac1d0b2c4/fonts/ttf/TUTU.ttf"
+    },
+    {
+     "style": "Pittogrammi",
+     "name": "TUTU-PITTOGRAMMI.ttf",
+     "from": "https://raw.githubusercontent.com/lascuolaopensource/xyz-tuturano-font-TUTU/69a3ec4a63d7e4e261938ef50ef091aac1d0b2c4/fonts/ttf/TUTU-PITTOGRAMMI.ttf"
+    }
+   ]
+  },
+  {
+   "id": "akshar",
+   "name": "Akshar",
+   "author": "Tall Chai",
+   "source": "https://github.com/tallchai/akshar-type/tree/aee865978b46640a409808b0fe7433202b8dc3cb",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Latin and Devanagari.",
+   "licence": "https://raw.githubusercontent.com/tallchai/akshar-type/aee865978b46640a409808b0fe7433202b8dc3cb/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Akshar[CTRS,wght].ttf",
+     "from": "https://raw.githubusercontent.com/tallchai/akshar-type/aee865978b46640a409808b0fe7433202b8dc3cb/fonts/variable/Akshar[CTRS,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "ar-one-sans",
+   "name": "AR One Sans",
+   "author": "Niteesh Yadav",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/aronesans",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/aronesans/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "AROneSans[ARRR,wght].ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/aronesans/AROneSans[ARRR,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "jaini",
+   "name": "Jaini",
+   "author": "Girish Dalvi, Maithili Shingre, Taresh Vohra (Ek Type)",
+   "source": "https://github.com/EkType/Jaini/tree/4d2bcf9760fccb42eb95a079a17c430907059f58/fonts/ttf",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Jaini uses horizontal conjuncts; Jaini Purva keeps them vertically stacked.",
+   "licence": "https://raw.githubusercontent.com/EkType/Jaini/4d2bcf9760fccb42eb95a079a17c430907059f58/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jaini-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/EkType/Jaini/4d2bcf9760fccb42eb95a079a17c430907059f58/fonts/ttf/Jaini-Regular.ttf"
+    },
+    {
+     "style": "Purva",
+     "name": "JainiPurva-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/EkType/Jaini/4d2bcf9760fccb42eb95a079a17c430907059f58/fonts/ttf/JainiPurva-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "dotmatrix",
+   "name": "DotMatrix",
+   "author": "Gissio",
+   "source": "https://github.com/Gissio/font_DotMatrix/tree/b968c7bc8089293a2c4b0b577684ed471f0694ca/fonts/ttf",
+   "kinds": [
+    "pixel",
+    "mono"
+   ],
+   "credit": "Only the Regular cut of Code, Mono and Sans; the repository holds about 72 faces.",
+   "licence": "https://raw.githubusercontent.com/Gissio/font_DotMatrix/b968c7bc8089293a2c4b0b577684ed471f0694ca/OFL.txt",
+   "faces": [
+    {
+     "style": "Code",
+     "name": "DotMatrixCode-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/Gissio/font_DotMatrix/b968c7bc8089293a2c4b0b577684ed471f0694ca/fonts/ttf/DotMatrixCode-Regular.ttf"
+    },
+    {
+     "style": "Mono",
+     "name": "DotMatrixMono-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/Gissio/font_DotMatrix/b968c7bc8089293a2c4b0b577684ed471f0694ca/fonts/ttf/DotMatrixMono-Regular.ttf"
+    },
+    {
+     "style": "Sans",
+     "name": "DotMatrixSans-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/Gissio/font_DotMatrix/b968c7bc8089293a2c4b0b577684ed471f0694ca/fonts/ttf/DotMatrixSans-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "mourier",
+   "name": "Mourier",
+   "author": "Eric Mourier; revival by Sébastien Hayez (Velvetyne)",
+   "source": "https://github.com/velvetyne/Mourier/tree/344849db8495978f01d28cc9230f82a1628da7fe",
+   "kinds": [
+    "display"
+   ],
+   "credit": "The older package, not the newer Cyrillic version.",
+   "licence": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Mourier.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/Mourier/344849db8495978f01d28cc9230f82a1628da7fe/fonts/Mourier.otf"
+    }
+   ]
+  },
+  {
+   "id": "arede-display",
+   "name": "Arede Display",
+   "author": "Marcel Arêde, Marcio Arêde",
+   "source": "https://github.com/aredebr/arede-display/tree/bfd7f60ac01a41214eade703d328ad044dc804c4",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/aredebr/arede-display/bfd7f60ac01a41214eade703d328ad044dc804c4/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "AredeDisplay[wght].ttf",
+     "from": "https://raw.githubusercontent.com/aredebr/arede-display/bfd7f60ac01a41214eade703d328ad044dc804c4/fonts/variable/AredeDisplay[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "girassol",
+   "name": "Girassol",
+   "author": "Liam Spradlin",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/girassol",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/girassol/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Girassol-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/girassol/Girassol-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "octagon-variable",
+   "name": "Octagon Variable",
+   "author": "HAW Hamburg Type Design workshop (Pierre Pané-Farré, Simon Thiefes)",
+   "source": "https://github.com/haw-type-design/octagon-variable/tree/8fcaad61a92465a2223430f1307203295fbd807e",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/haw-type-design/octagon-variable/8fcaad61a92465a2223430f1307203295fbd807e/LICENSE",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "OctagonVariableVF.ttf",
+     "from": "https://raw.githubusercontent.com/haw-type-design/octagon-variable/8fcaad61a92465a2223430f1307203295fbd807e/export/variable/ttf/OctagonVariableVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "gluten",
+   "name": "Gluten",
+   "author": "Ty Finck (Etcetera Type Co.)",
+   "source": "https://github.com/googlefonts/Gluten/tree/c8525e6a8d31dde1795485cc66f622beed3e5e80",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/googlefonts/Gluten/c8525e6a8d31dde1795485cc66f622beed3e5e80/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Gluten[slnt,wght].ttf",
+     "from": "https://raw.githubusercontent.com/googlefonts/Gluten/c8525e6a8d31dde1795485cc66f622beed3e5e80/fonts/variable/Gluten[slnt,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "sirin-stencil",
+   "name": "Sirin Stencil",
+   "author": "Olga Karpushina (Cyreal)",
+   "source": "https://github.com/cyrealtype/Sirin-Stencil/tree/803ade3c703e5f0feb4cb46526ecc71ca5e8fbd1",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/cyrealtype/Sirin-Stencil/803ade3c703e5f0feb4cb46526ecc71ca5e8fbd1/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "SirinStencil-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/cyrealtype/Sirin-Stencil/803ade3c703e5f0feb4cb46526ecc71ca5e8fbd1/fonts/TTF/SirinStencil-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "blue-ocean",
+   "name": "Blue Ocean",
+   "author": "Eli Heuer (renamed variable fork of Bluu Next)",
+   "source": "https://github.com/eliheuer/blue-ocean/tree/6b43f51833b5275502bd0032768a5a521c4e069e",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/eliheuer/blue-ocean/6b43f51833b5275502bd0032768a5a521c4e069e/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "BlueOcean.ttf",
+     "from": "https://raw.githubusercontent.com/eliheuer/blue-ocean/6b43f51833b5275502bd0032768a5a521c4e069e/fonts/ttf/BlueOcean.ttf"
+    }
+   ]
+  },
+  {
+   "id": "chomsky",
+   "name": "Chomsky",
+   "author": "Fredrick Brennan",
+   "source": "https://github.com/ctrlcctrlv/chomsky/tree/30d941bc825bdb488e36622e86ed913271fe1837",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Version 2.3.",
+   "licence": "https://raw.githubusercontent.com/ctrlcctrlv/chomsky/30d941bc825bdb488e36622e86ed913271fe1837/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Chomsky.otf",
+     "from": "https://raw.githubusercontent.com/ctrlcctrlv/chomsky/30d941bc825bdb488e36622e86ed913271fe1837/dist/Chomsky.otf"
+    }
+   ]
+  },
+  {
+   "id": "langar",
+   "name": "Langar",
+   "author": "Alessia Mazzarella (Typeland)",
+   "source": "https://github.com/typeland/Langar/tree/82c844e60ab055cef1169f7825bc119ea3bd5090",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Gurmukhi and Latin.",
+   "licence": "https://raw.githubusercontent.com/typeland/Langar/82c844e60ab055cef1169f7825bc119ea3bd5090/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Langar-Regular.otf",
+     "from": "https://raw.githubusercontent.com/typeland/Langar/82c844e60ab055cef1169f7825bc119ea3bd5090/Fonts/OTF/Langar-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "tiny5-mono",
+   "name": "Tiny5 Mono",
+   "author": "Stefan Schmidt",
+   "source": "https://github.com/Gissio/font_Tiny5Mono/tree/db8f99a8de0194073bad3a9722202e9c3d96f683/fonts/variable",
+   "kinds": [
+    "pixel",
+    "mono"
+   ],
+   "credit": "Roman only; the repository also has italic files.",
+   "licence": "https://raw.githubusercontent.com/Gissio/font_Tiny5Mono/db8f99a8de0194073bad3a9722202e9c3d96f683/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Tiny5Mono[BLED,JITT,ROND,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/Gissio/font_Tiny5Mono/db8f99a8de0194073bad3a9722202e9c3d96f683/fonts/variable/Tiny5Mono[BLED,JITT,ROND,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "tiny5-code",
+   "name": "Tiny5 Code",
+   "author": "Stefan Schmidt",
+   "source": "https://github.com/Gissio/font_Tiny5Mono/tree/db8f99a8de0194073bad3a9722202e9c3d96f683/fonts/variable",
+   "kinds": [
+    "pixel",
+    "mono"
+   ],
+   "credit": "Roman only; the repository also has italic files.",
+   "licence": "https://raw.githubusercontent.com/Gissio/font_Tiny5Mono/db8f99a8de0194073bad3a9722202e9c3d96f683/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Tiny5Code[BLED,JITT,ROND,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/Gissio/font_Tiny5Mono/db8f99a8de0194073bad3a9722202e9c3d96f683/fonts/variable/Tiny5Code[BLED,JITT,ROND,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "libertine-super",
+   "name": "Libertine Super",
+   "author": "Bastien Sozeau (NoirBlancRouge)",
+   "source": "https://github.com/noirblancrouge/LibertineSuper/tree/e6d97633235e5bdb361fed1e5f3ac01f4712bafd",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/e6d97633235e5bdb361fed1e5f3ac01f4712bafd/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Libertine-Super[wght].ttf",
+     "from": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/e6d97633235e5bdb361fed1e5f3ac01f4712bafd/fonts/variable/Libertine-Super[wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "climax-1888",
+   "name": "Climax 1888",
+   "author": "Charles E. Heyer; revival by Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/climax-1888",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Climax1888-Regular.otf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/climax-1888/fonts/Climax1888-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "tekitoupoem",
+   "name": "TekitouPoem",
+   "author": "Hagi42 (Cockatrice Digital)",
+   "source": "https://github.com/Hagi42/TekitouPoem-Font/tree/3b35489449ea5625e51de75f78ca50a9ede8f4d1",
+   "kinds": [
+    "script"
+   ],
+   "credit": "Handwritten Japanese, about 5.5 MB per file. Per its maker, the heavier cuts were thickened by machine and can fill in at small sizes.",
+   "licence": "https://raw.githubusercontent.com/Hagi42/TekitouPoem-Font/3b35489449ea5625e51de75f78ca50a9ede8f4d1/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "TekitouPoem.ttf",
+     "from": "https://raw.githubusercontent.com/Hagi42/TekitouPoem-Font/3b35489449ea5625e51de75f78ca50a9ede8f4d1/TekitouPoem.ttf"
+    },
+    {
+     "style": "SemiBold",
+     "name": "TekitouPoem_SemiBold.ttf",
+     "from": "https://raw.githubusercontent.com/Hagi42/TekitouPoem-Font/3b35489449ea5625e51de75f78ca50a9ede8f4d1/TekitouPoem_SemiBold.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "TekitouPoem_Bold.ttf",
+     "from": "https://raw.githubusercontent.com/Hagi42/TekitouPoem-Font/3b35489449ea5625e51de75f78ca50a9ede8f4d1/TekitouPoem_Bold.ttf"
+    },
+    {
+     "style": "ExtraBold",
+     "name": "TekitouPoem_ExtraBold.ttf",
+     "from": "https://raw.githubusercontent.com/Hagi42/TekitouPoem-Font/3b35489449ea5625e51de75f78ca50a9ede8f4d1/TekitouPoem_ExtraBold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "karantina",
+   "name": "Karantina",
+   "author": "Rony Koch",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/karantina",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Hebrew and Latin.",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/karantina/OFL.txt",
+   "faces": [
+    {
+     "style": "Light",
+     "name": "Karantina-Light.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/karantina/Karantina-Light.ttf"
+    },
+    {
+     "style": "Regular",
+     "name": "Karantina-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/karantina/Karantina-Regular.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "Karantina-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/karantina/Karantina-Bold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "braah-one",
+   "name": "Braah One",
+   "author": "Ashish Kumar (Art & Type)",
+   "source": "https://github.com/artandtype/Braah/tree/2b7ba2ea006af5a55313158531b6f0b71eca5ff8",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Gurmukhi and Latin.",
+   "licence": "https://raw.githubusercontent.com/artandtype/Braah/2b7ba2ea006af5a55313158531b6f0b71eca5ff8/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "BraahOne-Regular.otf",
+     "from": "https://raw.githubusercontent.com/artandtype/Braah/2b7ba2ea006af5a55313158531b6f0b71eca5ff8/fonts/otf/BraahOne-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "adobe-variable-font-prototype",
+   "name": "Adobe Variable Font Prototype",
+   "author": "Frank Grießhammer (Adobe)",
+   "source": "https://github.com/adobe-fonts/adobe-variable-font-prototype/releases/tag/1.004",
+   "kinds": [
+    "display"
+   ],
+   "credit": "A compatibility specimen with a contrast axis, not a production face.",
+   "licence": "https://raw.githubusercontent.com/adobe-fonts/adobe-variable-font-prototype/c963ede409eb2e1d4904a66920c46f2346cb8cfb/LICENSE.md",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "AdobeVFPrototype.ttf",
+     "from": "https://github.com/adobe-fonts/adobe-variable-font-prototype/releases/download/1.004/AdobeVFPrototype.ttf"
+    }
+   ]
+  },
+  {
+   "id": "tmt-dreidel",
+   "name": "TMT Dreidel",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/dreidel",
+   "kinds": [
+    "pixel"
+   ],
+   "credit": "Limited character set.",
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/dreidel/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-DreidelVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/dreidel/variable/TMT-DreidelVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "tmt-caffeine",
+   "name": "TMT Caffeine",
+   "author": "Gabriel Drozdov (Too Much Type)",
+   "source": "https://github.com/gabrieldrozdov/too-much-type/tree/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/caffeine",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/caffeine/license.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "TMT-CaffeineVF.ttf",
+     "from": "https://raw.githubusercontent.com/gabrieldrozdov/too-much-type/6872b5fde9ff8d7e0e597bcf0ef33fbfa4d08463/fonts/caffeine/variable/TMT-CaffeineVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "01-typekini",
+   "name": "01.typeKINI",
+   "author": "MaracXIE and LostSUN (fatsKINI)",
+   "source": "https://github.com/fatsKINI/01.typeKINI/tree/2e3b15ce4e4dae9e2cb16b164fc531928bc40236",
+   "kinds": [
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/fatsKINI/01.typeKINI/2e3b15ce4e4dae9e2cb16b164fc531928bc40236/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "01.typeKINI-VF.ttf",
+     "from": "https://raw.githubusercontent.com/fatsKINI/01.typeKINI/2e3b15ce4e4dae9e2cb16b164fc531928bc40236/01.typeKINI-VF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "sono",
+   "name": "Sono",
+   "author": "Ty Finck (Etcetera Type Co.)",
+   "source": "https://github.com/sursly/sono/tree/7dc859025b464e8530d90116782b5407b7b6376d",
+   "kinds": [
+    "mono"
+   ],
+   "licence": "https://raw.githubusercontent.com/sursly/sono/7dc859025b464e8530d90116782b5407b7b6376d/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Sono[MONO,wght].ttf",
+     "from": "https://raw.githubusercontent.com/sursly/sono/7dc859025b464e8530d90116782b5407b7b6376d/fonts/variable/Sono[MONO,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "kuhmard",
+   "name": "Kuhmard",
+   "author": "Azrast (lead designer Fateme Cheraghi)",
+   "source": "https://github.com/azrast-type/kuhmard/tree/e6f1eefd49503798adf0f1c0ab1a38bdc59ec26e",
+   "kinds": [
+    "serif"
+   ],
+   "credit": "Persian slab with a matching Latin.",
+   "licence": "https://raw.githubusercontent.com/azrast-type/kuhmard/e6f1eefd49503798adf0f1c0ab1a38bdc59ec26e/OFL.txt",
+   "faces": [
+    {
+     "style": "Bold",
+     "name": "Kuhmard-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/azrast-type/kuhmard/e6f1eefd49503798adf0f1c0ab1a38bdc59ec26e/fonts/ttf/Kuhmard-Bold.ttf"
+    }
+   ]
+  },
+  {
+   "id": "reggae-one",
+   "name": "Reggae One",
+   "author": "Fontworks Inc.",
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/reggaeone",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reggaeone/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ReggaeOne-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/reggaeone/ReggaeOne-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "freak-1889",
+   "name": "Freak 1889",
+   "author": "Ernst Lauschke; revival by Harold Lehmann (Font Revival)",
+   "source": "https://github.com/fontrevival/font-revival/tree/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/freak-1889",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Also offered under the MIT License at its source.",
+   "licence": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Freak1889-Regular.otf",
+     "from": "https://raw.githubusercontent.com/fontrevival/font-revival/09d9ef45be9cc80ea8069c5d2e44b78a3e9b0aa6/collection/freak-1889/fonts/Freak1889-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "montagu-slab",
+   "name": "Montagu Slab",
+   "author": "Florian Karsten",
+   "source": "https://github.com/floriankarsten/montagu-slab/tree/317bc2344f39f20620fae2424afc645aff7ab0ef",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/floriankarsten/montagu-slab/317bc2344f39f20620fae2424afc645aff7ab0ef/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "MontaguSlab[opsz,wght].ttf",
+     "from": "https://raw.githubusercontent.com/floriankarsten/montagu-slab/317bc2344f39f20620fae2424afc645aff7ab0ef/fonts/variable/MontaguSlab[opsz,wght].ttf"
+    }
+   ]
+  }
+ ]
+}

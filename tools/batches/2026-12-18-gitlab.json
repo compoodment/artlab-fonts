@@ -1,0 +1,102 @@
+{
+ "families": [
+  {
+   "id": "sligoil-micro",
+   "name": "Sligoil Micro",
+   "author": "Ariel Martín Pérez / Velvetyne",
+   "source": "https://gitlab.com/velvetyne/sligoil/-/tree/d6d999088dff79d3fab81c5661e52f2caa2c479d",
+   "kinds": [
+    "display"
+   ],
+   "credit": "COPYRIGHT.md and TRADEMARKS.md from the source are kept beside it.",
+   "licence": "https://gitlab.com/velvetyne/sligoil/-/raw/d6d999088dff79d3fab81c5661e52f2caa2c479d/LICENSE.txt",
+   "notices": [
+    {
+     "name": "COPYRIGHT.md",
+     "from": "https://gitlab.com/velvetyne/sligoil/-/raw/d6d999088dff79d3fab81c5661e52f2caa2c479d/COPYRIGHT.md"
+    },
+    {
+     "name": "TRADEMARKS.md",
+     "from": "https://gitlab.com/velvetyne/sligoil/-/raw/d6d999088dff79d3fab81c5661e52f2caa2c479d/TRADEMARKS.md"
+    }
+   ],
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "SligoilVF.ttf",
+     "from": "https://gitlab.com/velvetyne/sligoil/-/raw/d6d999088dff79d3fab81c5661e52f2caa2c479d/fonts/variable/SligoilVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "kaeru-kaeru",
+   "name": "Kaeru Kaeru",
+   "author": "Isabel Motz, NoFoundry and Velvetyne",
+   "source": "https://gitlab.com/velvetyne/kaerukaeru/-/tree/dae804908ffb9249af2c4ee0b65a4a9084620de5",
+   "kinds": [
+    "display"
+   ],
+   "credit": "COPYRIGHT.md from the source is kept beside it.",
+   "licence": "https://gitlab.com/velvetyne/kaerukaeru/-/raw/dae804908ffb9249af2c4ee0b65a4a9084620de5/LICENSE.txt",
+   "notices": [
+    {
+     "name": "COPYRIGHT.md",
+     "from": "https://gitlab.com/velvetyne/kaerukaeru/-/raw/dae804908ffb9249af2c4ee0b65a4a9084620de5/COPYRIGHT.md"
+    }
+   ],
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "kaerukaeru-Regular.otf",
+     "from": "https://gitlab.com/velvetyne/kaerukaeru/-/raw/dae804908ffb9249af2c4ee0b65a4a9084620de5/fonts/kaerukaeru-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "lineal",
+   "name": "Lineal",
+   "author": "Frank Adebiaye, developed by Anton Moglia and Ariel Martín Pérez / Velvetyne",
+   "source": "https://gitlab.com/velvetyne/lineal/-/tree/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Version 2. COPYRIGHT.md and TRADEMARKS.md from the source are kept beside it.",
+   "licence": "https://gitlab.com/velvetyne/lineal/-/raw/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa/LICENSE.txt",
+   "notices": [
+    {
+     "name": "COPYRIGHT.md",
+     "from": "https://gitlab.com/velvetyne/lineal/-/raw/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa/COPYRIGHT.md"
+    },
+    {
+     "name": "TRADEMARKS.md",
+     "from": "https://gitlab.com/velvetyne/lineal/-/raw/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa/TRADEMARKS.md"
+    }
+   ],
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "LinealVF.ttf",
+     "from": "https://gitlab.com/velvetyne/lineal/-/raw/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa/fonts/Variable/LinealVF.ttf"
+    }
+   ]
+  },
+  {
+   "id": "alfphabet-iv",
+   "name": "Alfphabet IV",
+   "author": "Pierre Huyghebaert and Ludivine Loiseau / Open Source Publishing",
+   "source": "https://gitlab.constantvzw.org/osp/foundry.alfphabet/-/tree/156e99b08b43b9971a49482d4a3a67260623c1fd",
+   "kinds": [
+    "display"
+   ],
+   "credit": "The licence covers Alfphabet IV only.",
+   "licence": "https://gitlab.constantvzw.org/osp/foundry.alfphabet/-/raw/156e99b08b43b9971a49482d4a3a67260623c1fd/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Alfphabet-IV.otf",
+     "from": "https://gitlab.constantvzw.org/osp/foundry.alfphabet/-/raw/156e99b08b43b9971a49482d4a3a67260623c1fd/fonts/Alfphabet-IV.otf"
+    }
+   ]
+  }
+ ]
+}

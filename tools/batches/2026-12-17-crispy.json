@@ -1,0 +1,196 @@
+{
+ "families": [
+  {
+   "id": "crispy",
+   "name": "Crispy",
+   "author": "The Crispy Project Authors",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/agyeiagyeiagyei/Crispy/tree/69542444ca65767b9a3aabb56ec7b5199bc52ebf",
+   "licence": "https://raw.githubusercontent.com/agyeiagyeiagyei/Crispy/69542444ca65767b9a3aabb56ec7b5199bc52ebf/OFL.txt",
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "Crispy[GRAD,LCWD,ROND,SPAC,XOPQ,XTRA,YMOD,YOPQ,opsz,slnt,wdth,wght].ttf",
+     "from": "https://raw.githubusercontent.com/agyeiagyeiagyei/Crispy/69542444ca65767b9a3aabb56ec7b5199bc52ebf/fonts/variable/Crispy[GRAD,LCWD,ROND,SPAC,XOPQ,XTRA,YMOD,YOPQ,opsz,slnt,wdth,wght].ttf"
+    }
+   ]
+  },
+  {
+   "id": "nithya-ranjana",
+   "name": "Nithya Ranjana",
+   "author": "The Nithya Ranjana Project Authors (EkType)",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/EkType/Nithya-Ranjana/tree/385f8d73ea7061dde0598744db0d31b6e6a1a555",
+   "licence": "https://raw.githubusercontent.com/EkType/Nithya-Ranjana/385f8d73ea7061dde0598744db0d31b6e6a1a555/OFL.txt",
+   "faces": [
+    {
+     "style": "Devanagari input",
+     "name": "NithyaRanjanaDU-Regular.otf",
+     "from": "https://raw.githubusercontent.com/EkType/Nithya-Ranjana/385f8d73ea7061dde0598744db0d31b6e6a1a555/Fonts/NithyaRanjanaDU-Regular.otf"
+    },
+    {
+     "style": "Newa input",
+     "name": "NithyaRanjanaNU-Regular.otf",
+     "from": "https://raw.githubusercontent.com/EkType/Nithya-Ranjana/385f8d73ea7061dde0598744db0d31b6e6a1a555/Fonts/NithyaRanjanaNU-Regular.otf"
+    }
+   ],
+   "credit": "Type Devanagari with the Devanagari input face, or Newa with the Newa input face; both draw Ranjana."
+  },
+  {
+   "id": "eldur",
+   "name": "Eldur",
+   "author": "Benjamin Pang (molarmanful)",
+   "kinds": [
+    "display",
+    "pixel"
+   ],
+   "source": "https://github.com/molarmanful/eldur/tree/a3c2ababc732fc9e2ca6aec7e0f4da8f7f9419f6",
+   "licence": "https://raw.githubusercontent.com/molarmanful/eldur/a3c2ababc732fc9e2ca6aec7e0f4da8f7f9419f6/LICENSE",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "eldur.ttf",
+     "from": "https://github.com/molarmanful/eldur/releases/download/v0.0.5/eldur.ttf"
+    }
+   ]
+  },
+  {
+   "id": "kirang-haerang",
+   "name": "Kirang Haerang",
+   "author": "Woowahan Brothers",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/kiranghaerang",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kiranghaerang/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "KirangHaerang-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/kiranghaerang/KirangHaerang-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "apfel-grotezk",
+   "name": "Apfel Grotezk",
+   "author": "Collletttivo",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/collletttivo/apfel-grotezk/tree/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea",
+   "licence": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/LICENSE.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "ApfelGrotezk-Regular.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Regular.otf"
+    },
+    {
+     "style": "Brukt",
+     "name": "ApfelGrotezk-Brukt.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Brukt.otf"
+    },
+    {
+     "style": "Fett",
+     "name": "ApfelGrotezk-Fett.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Fett.otf"
+    },
+    {
+     "style": "Satt",
+     "name": "ApfelGrotezk-Satt.otf",
+     "from": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/8b4c9f2682d274d7fae81d8eceef24f7f2fba4ea/fonts/ApfelGrotezk-Satt.otf"
+    }
+   ]
+  },
+  {
+   "id": "ruslan-display",
+   "name": "Ruslan Display",
+   "author": "Oleg Snarsky, Denis Masharov, Vladimir Rabdu",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/ruslandisplay",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/ruslandisplay/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "RuslanDisplay-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/ruslandisplay/RuslanDisplay-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "jersey-10-charted",
+   "name": "Jersey 10 Charted",
+   "author": "Sarah Cadigan-Fried",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey10charted",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey10charted/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jersey10Charted-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey10charted/Jersey10Charted-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "jersey-15-charted",
+   "name": "Jersey 15 Charted",
+   "author": "Sarah Cadigan-Fried",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey15charted",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey15charted/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jersey15Charted-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey15charted/Jersey15Charted-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "jersey-20-charted",
+   "name": "Jersey 20 Charted",
+   "author": "Sarah Cadigan-Fried",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey20charted",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey20charted/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jersey20Charted-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey20charted/Jersey20Charted-Regular.ttf"
+    }
+   ]
+  },
+  {
+   "id": "jersey-25-charted",
+   "name": "Jersey 25 Charted",
+   "author": "Sarah Cadigan-Fried",
+   "kinds": [
+    "display"
+   ],
+   "source": "https://github.com/google/fonts/tree/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey25charted",
+   "licence": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey25charted/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "Jersey25Charted-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/google/fonts/20dee7337756860a8bdf90299441dd05900d9465/ofl/jersey25charted/Jersey25Charted-Regular.ttf"
+    }
+   ]
+  }
+ ]
+}

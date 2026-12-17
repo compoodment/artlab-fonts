@@ -1,0 +1,207 @@
+{
+ "families": [
+  {
+   "id": "pendown",
+   "name": "Pendown",
+   "author": "Font Studio (Podzi)",
+   "source": "https://podzi.app/fonts/pendown/",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Maker URL, not pinned; the file is checked by SHA-256.",
+   "licence": {
+    "url": "https://podzi.app/fonts/pendown/OFL.txt",
+    "sha256": "9b66a5bab3c1f9d3f633b4b9ca20760b716b97eb2b6ebf66ef3d9d7001b54ace"
+   },
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "pendown-variable.ttf",
+     "from": {
+      "url": "https://podzi.app/fonts/pendown/pendown-variable.ttf",
+      "sha256": "d5e33e416414bc0fd4630e067f370afd9746b675746288d7b67a099574e06bfe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plotline",
+   "name": "Plotline",
+   "author": "Font Studio (Podzi)",
+   "source": "https://podzi.app/fonts/plotline/",
+   "kinds": [
+    "display"
+   ],
+   "credit": "A numeric novelty font: type numbers in brackets to draw a chart. Maker URL, not pinned; checked by SHA-256.",
+   "licence": {
+    "url": "https://podzi.app/fonts/plotline/OFL.txt",
+    "sha256": "7917bcc98ce51545e05373a2056cb6b8d19f9fdd7ec304f27ef85165e1a9f596"
+   },
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "plotline-variable.ttf",
+     "from": {
+      "url": "https://podzi.app/fonts/plotline/plotline-variable.ttf",
+      "sha256": "9d1031cae86b3709449abebf7958edbb12a7575a98f2e95f657ab631ac27fe4b"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lumen",
+   "name": "Lumen",
+   "author": "Font Studio (Lumen Project Authors)",
+   "source": "https://podzi.app/fonts/lumen/",
+   "kinds": [
+    "pixel"
+   ],
+   "credit": "Maker URL, not pinned; checked by SHA-256.",
+   "licence": {
+    "url": "https://podzi.app/fonts/lumen/OFL.txt",
+    "sha256": "9a5f2d5a5c966ea787ea4c260f12a94141af3afc1fd77952fd38d29084561932"
+   },
+   "faces": [
+    {
+     "style": "Variable",
+     "name": "lumen-variable.ttf",
+     "from": {
+      "url": "https://podzi.app/fonts/lumen/lumen-variable.ttf",
+      "sha256": "91b8bc1327b7b0b060a520c0c6debcc14dd47227a2a160a28301f1829947dd4c"
+     }
+    }
+   ]
+  },
+  {
+   "id": "everhand",
+   "name": "Everhand",
+   "author": "Font Studio (Podzi)",
+   "source": "https://podzi.app/fonts/everhand/",
+   "kinds": [
+    "script"
+   ],
+   "credit": "Maker URL, not pinned; checked by SHA-256.",
+   "licence": {
+    "url": "https://podzi.app/fonts/everhand/OFL.txt",
+    "sha256": "c38767a5e52163251626c62dc083344aa7bcb07b5a40be03f5ee557c1a225735"
+   },
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "everhand-regular.ttf",
+     "from": {
+      "url": "https://podzi.app/fonts/everhand/everhand-regular.ttf",
+      "sha256": "482206146e91de5a34ef4e1a42b934fe166f118907b116f9fabb217a2522eb99"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gnomon",
+   "name": "Gnomon",
+   "author": "Owen Earl",
+   "source": "https://github.com/indestructible-type/indestructible-type.github.io/blob/87febe90218955a8b5ace118fbe156d55d601ce3/Gnomon.zip",
+   "kinds": [
+    "display"
+   ],
+   "credit": "Two faces made to be layered: Simple (variable) underneath and Foreground on top, aligned, to draw the shadow.",
+   "licence": {
+    "zip": "https://raw.githubusercontent.com/indestructible-type/indestructible-type.github.io/87febe90218955a8b5ace118fbe156d55d601ce3/Gnomon.zip",
+    "member": "LICENSE.md",
+    "sha256": "65484592418ccec7d0ecd72c19ca62534bc1589ad73a3da1dc5117557e8cfcd6"
+   },
+   "faces": [
+    {
+     "style": "Foreground",
+     "name": "Gnomon-Foreground.ttf",
+     "from": {
+      "zip": "https://raw.githubusercontent.com/indestructible-type/indestructible-type.github.io/87febe90218955a8b5ace118fbe156d55d601ce3/Gnomon.zip",
+      "member": "Gnomon-Foreground.ttf",
+      "sha256": "65484592418ccec7d0ecd72c19ca62534bc1589ad73a3da1dc5117557e8cfcd6"
+     }
+    },
+    {
+     "style": "Simple",
+     "name": "Gnomon-Simple.ttf",
+     "from": {
+      "zip": "https://raw.githubusercontent.com/indestructible-type/indestructible-type.github.io/87febe90218955a8b5ace118fbe156d55d601ce3/Gnomon.zip",
+      "member": "Gnomon-Simple.ttf",
+      "sha256": "65484592418ccec7d0ecd72c19ca62534bc1589ad73a3da1dc5117557e8cfcd6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bluu-next",
+   "name": "Bluu Next",
+   "author": "Jean-Baptiste Morizot, Titling by Julien Imbert (Velvetyne)",
+   "source": "https://github.com/velvetyne/BluuNext/tree/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts",
+   "kinds": [
+    "serif"
+   ],
+   "licence": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/OFL_BluuNext.txt",
+   "faces": [
+    {
+     "style": "Bold",
+     "name": "BluuNext-Bold.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Bold.otf"
+    },
+    {
+     "style": "Bold Italic",
+     "name": "BluuNext-Bolditalic.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Bolditalic.otf"
+    },
+    {
+     "style": "Titling",
+     "name": "BluuNext-Titling.otf",
+     "from": "https://raw.githubusercontent.com/velvetyne/BluuNext/a1d39f03faef4288ed99dca9f9a757b30e0b2627/Fonts/BluuNext-Titling.otf"
+    }
+   ]
+  },
+  {
+   "id": "on-top",
+   "name": "On Top",
+   "author": "lrkqz",
+   "source": "https://github.com/lrkqz/ontop-font/tree/c4a6ea3c3a93f1ce03871b19c67eeee10870024c",
+   "kinds": [
+    "display"
+   ],
+   "licence": "https://raw.githubusercontent.com/lrkqz/ontop-font/c4a6ea3c3a93f1ce03871b19c67eeee10870024c/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "OnTop-Regular.otf",
+     "from": "https://raw.githubusercontent.com/lrkqz/ontop-font/c4a6ea3c3a93f1ce03871b19c67eeee10870024c/fonts/otf/OnTop-Regular.otf"
+    }
+   ]
+  },
+  {
+   "id": "rooyin-free",
+   "name": "Rooyin Free",
+   "author": "Mohammad Darvishi",
+   "source": "https://github.com/MohamadDarvishi/Rooyin/tree/34547205edfc77a11eebe1f9bd20de849870729f/Fonts/Font%20Family",
+   "kinds": [
+    "pixel"
+   ],
+   "credit": "Persian and Latin pixels; the Font Family folder's three files.",
+   "licence": "https://raw.githubusercontent.com/MohamadDarvishi/Rooyin/34547205edfc77a11eebe1f9bd20de849870729f/OFL.txt",
+   "faces": [
+    {
+     "style": "Regular",
+     "name": "RooyinFree-Regular.ttf",
+     "from": "https://raw.githubusercontent.com/MohamadDarvishi/Rooyin/34547205edfc77a11eebe1f9bd20de849870729f/Fonts/Font%20Family/RooyinFree-Regular.ttf"
+    },
+    {
+     "style": "Bold",
+     "name": "RooyinFree-Bold.ttf",
+     "from": "https://raw.githubusercontent.com/MohamadDarvishi/Rooyin/34547205edfc77a11eebe1f9bd20de849870729f/Fonts/Font%20Family/RooyinFree-Bold.ttf"
+    },
+    {
+     "style": "Regular Dots 2",
+     "name": "RooyinFree-RegularDots2.ttf",
+     "from": "https://raw.githubusercontent.com/MohamadDarvishi/Rooyin/34547205edfc77a11eebe1f9bd20de849870729f/Fonts/Font%20Family/RooyinFree-RegularDots2.ttf"
+    }
+   ]
+  }
+ ]
+}
