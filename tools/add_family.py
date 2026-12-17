@@ -47,6 +47,14 @@ def is_ofl(data):
     return "sil open font license" in text.lower()
 
 
+def artlab_name(name):
+    """Artlab downloads a file by its name in a URL, so names keep to letters, digits and - _ . [ ] , (Monaspace's
+    "Monaspace Radon Var.ttf" became Monaspace-Radon-Var.ttf)."""
+    if not (0 < len(name) <= 120 and all(c.isascii() and (c.isalnum() or c in "-_.[],") for c in name)):
+        raise ValueError(f"{name!r}: rename it with letters, digits and - _ . [ ] , only (keep the bytes)")
+    return name
+
+
 def pinned(path):
     data = path.read_bytes()
     return {"name": path.name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
@@ -59,7 +67,7 @@ def add(family):
     out.mkdir()
     faces = []
     for face in family["faces"]:
-        (out / face["name"]).write_bytes(fetch(face["from"]))
+        (out / artlab_name(face["name"])).write_bytes(fetch(face["from"]))
         faces.append({"style": face["style"], "file": pinned(out / face["name"])})
     licence = out / family.get("licence_file", "OFL.txt")
     licence.write_bytes(fetch(family["licence"]))

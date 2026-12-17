@@ -6840,7 +6840,7 @@
         {
           "style": "Variable",
           "file": {
-            "name": "Monaspace Radon Var.ttf",
+            "name": "Monaspace-Radon-Var.ttf",
             "size": 2599812,
             "sha256": "aea30a6d1e481045904674f8cc90e7f14b718510ef21288f1520a6170116e909"
           }
@@ -6864,7 +6864,7 @@
         {
           "style": "Variable",
           "file": {
-            "name": "Monaspace Krypton Var.ttf",
+            "name": "Monaspace-Krypton-Var.ttf",
             "size": 1363340,
             "sha256": "6462cae55b336ae6ffb7c8f1932177960510a4207e65803f527b276d42c8a240"
           }
@@ -9090,7 +9090,7 @@
         {
           "style": "Regular",
           "file": {
-            "name": "Resistance générale.otf",
+            "name": "Resistance-generale.otf",
             "size": 15872,
             "sha256": "e18d057db6e92a242b633b35956770389b05d3ce79faeeaeb628c556836a0bdf"
           }
@@ -9601,7 +9601,7 @@
         {
           "style": "Variable",
           "file": {
-            "name": "Minipax Variable.ttf",
+            "name": "Minipax-Variable.ttf",
             "size": 255968,
             "sha256": "f691463a53980d0d0a84b6309f43dab9e440b2fb0c44fe730726c96f463df34f"
           }

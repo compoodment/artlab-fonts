@@ -852,7 +852,7 @@
       "faces": [
         {
           "style": "Regular",
-          "name": "Resistance générale.otf",
+          "name": "Resistance-generale.otf",
           "from": "https://raw.githubusercontent.com/velvetyne/resistance-generale/b45a061aa8e7f1fdd783fc3170438bf7238ca656/fonts/Resistance%20g%C3%A9n%C3%A9rale.otf"
         }
       ],
@@ -1214,7 +1214,7 @@
       "faces": [
         {
           "style": "Variable",
-          "name": "Minipax Variable.ttf",
+          "name": "Minipax-Variable.ttf",
           "from": "https://raw.githubusercontent.com/ronotypo/Minipax/5d03c3b8171e760b21e399ae24af64f0d937f4ec/fonts/variable/Minipax%20Variable.ttf"
         }
       ]

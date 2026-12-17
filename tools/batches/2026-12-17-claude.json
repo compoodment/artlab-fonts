@@ -671,7 +671,7 @@
    "faces": [
     {
      "style": "Variable",
-     "name": "Monaspace Radon Var.ttf",
+     "name": "Monaspace-Radon-Var.ttf",
      "from": {
       "zip": "https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-variable-v1.400.zip",
       "member": "Variable Fonts/Monaspace Radon/Monaspace Radon Var.ttf"
@@ -691,7 +691,7 @@
    "faces": [
     {
      "style": "Variable",
-     "name": "Monaspace Krypton Var.ttf",
+     "name": "Monaspace-Krypton-Var.ttf",
      "from": {
       "zip": "https://github.com/githubnext/monaspace/releases/download/v1.400/monaspace-variable-v1.400.zip",
       "member": "Variable Fonts/Monaspace Krypton/Monaspace Krypton Var.ttf"
