@@ -13,6 +13,9 @@ contains the complete original GUST distribution archive. Sans Bullshit Sans use
 licence (`BSD-License.txt`). See each family’s licence for
 redistribution terms.
 
+Artlab's own tools in `tools/` and the catalogue metadata in `catalogue-entries.json` are under the
+[MIT licence](tools/LICENSE). The font files and their upstream materials keep the terms in their family folders.
+
 To add a family, copy the original font files, the applicable licence, and credits into its own folder.
 Append an entry to `catalogue-entries.json` with the family metadata and each file’s size and SHA-256.
 Artlab pins the new entry to the commit that contains those files.
