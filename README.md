@@ -15,7 +15,7 @@ Most families use the SIL Open Font License 1.1 (`OFL.txt`). Fungal uses the Bit
 contains the complete original GUST distribution archive. Sans Bullshit Sans uses the Apache License 2.0
 (`Apache-License-2.0.txt`), Quarantype and Zara the WTFPL, version 2 (`WTFPL.txt`), and Boxis the BSD
 licence (`BSD-License.txt`). See each family’s licence for
-redistribution terms.
+redistribution terms; the root [LICENSE](LICENSE) says the same.
 
 Artlab's own tools in `tools/` and the catalogue metadata in `catalogue-entries.json` are under the
 [MIT licence](tools/LICENSE). The font files and their upstream materials keep the terms in their family folders.

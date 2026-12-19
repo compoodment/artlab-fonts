@@ -1,0 +1,4 @@
+Each font keeps its own licence: see the licence file in its folder.
+
+Artlab's own tools in tools/ and the catalogue metadata in catalogue-entries.json are under the MIT licence:
+see tools/LICENSE.
